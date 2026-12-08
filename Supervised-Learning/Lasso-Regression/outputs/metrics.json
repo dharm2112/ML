@@ -1,0 +1,20 @@
+{
+  "model": "LassoRegression",
+  "alpha": 0.1,
+  "mae": 1.6382502485720891,
+  "mse": 3.9880433897049854,
+  "rmse": 1.9970086103231968,
+  "r2": 0.9952288853811895,
+  "coefficients": {
+    "area": 21.283264074695985,
+    "bedrooms": 3.86227422142519,
+    "age": -4.319407788454842,
+    "bathrooms": 2.0132010200170902,
+    "location_score": 6.078036333020405,
+    "decorative_index": -0.0
+  },
+  "zeroed_features": [
+    "decorative_index"
+  ],
+  "intercept": 94.35437499999999
+}
