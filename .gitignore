@@ -226,3 +226,7 @@ __marimo__/
 *.joblib
 *.pkl
 
+# Agent skills & lockfile
+.agents/
+skills-lock.json
+
