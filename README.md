@@ -60,7 +60,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 | **Ridge Regression (L2)** | L2 penalty, coefficient shrinkage, multicollinearity handling, `GridSearchCV` | [Supervised-Learning/Ridge-Regression](Supervised-Learning/Ridge-Regression/README.md) | Complete |
 | **Lasso Regression (L1)** | L1 penalty, Coordinate Descent, soft-thresholding, automatic feature selection | [Supervised-Learning/Lasso-Regression](Supervised-Learning/Lasso-Regression/README.md) | Complete |
 | **Elastic Net (L1 + L2)** | Combined L1 + L2 penalty, `l1_ratio` tuning, 4-model regularization comparison | [Supervised-Learning/Elastic-Net](Supervised-Learning/Elastic-Net/README.md) | Complete |
-| **Logistic Regression** | Binary & multiclass classification, sigmoid, log loss, decision boundaries | [Supervised-Learning/Logistic-Regression](Supervised-Learning/Logistic-Regression/README.md) | Planned |
+| **Logistic Regression** | Binary & multiclass classification, sigmoid, log loss, decision boundaries | [Supervised-Learning/Logistic-Regression](Supervised-Learning/Logistic-Regression/README.md) | Complete |
 | **Decision Tree** | Tree-based splitting, impurity criteria, pruning | [Supervised-Learning/Decision-Tree](Supervised-Learning/Decision-Tree/README.md) | Planned |
 | **Random Forest** | Bagging and ensemble decision trees | [Supervised-Learning/Random-Forest](Supervised-Learning/Random-Forest/README.md) | Planned |
 | **Gradient Boosting** | Sequential boosting over residual errors | [Supervised-Learning/Gradient-Boosting](Supervised-Learning/Gradient-Boosting/README.md) | Planned |
@@ -99,7 +99,7 @@ ML/
 │   ├── Ridge-Regression/              # Complete module
 │   ├── Lasso-Regression/              # Complete module
 │   ├── Elastic-Net/                   # Complete module
-│   ├── Logistic-Regression/           # Planned module placeholder
+│   ├── Logistic-Regression/           # Complete module (theory, from-scratch, sklearn, production)
 │   ├── Decision-Tree/                 # Planned module placeholder
 │   ├── Random-Forest/                 # Planned module placeholder
 │   ├── Gradient-Boosting/             # Planned module placeholder
@@ -219,6 +219,7 @@ Follow the completed modules in order to build concepts progressively:
 3. **[Ridge Regression (L2)](Supervised-Learning/Ridge-Regression/README.md)** — Learn how L2 penalties shrink weights and stabilize correlated features.
 4. **[Lasso Regression (L1)](Supervised-Learning/Lasso-Regression/README.md)** — Learn Coordinate Descent, soft-thresholding, and automatic feature selection.
 5. **[Elastic Net (L1 + L2)](Supervised-Learning/Elastic-Net/README.md)** — Combine L1 + L2 penalties, tune `alpha` and `l1_ratio` with `GridSearchCV`, and compare all four models.
+6. **[Logistic Regression](Supervised-Learning/Logistic-Regression/README.md)** — Master binary & multiclass classification, sigmoid, odds/log-odds, Log Loss, Gradient Descent, regularization (`C`), and threshold tuning.
 
 ---
 
@@ -241,16 +242,16 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (5 Modules)
+### Completed (6 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
 - [x] Lasso Regression (L1 Regularization)
 - [x] Elastic Net (L1 + L2 Regularization)
+- [x] Logistic Regression
 
 ### Upcoming / Planned
-- [ ] Logistic Regression *(next topic in roadmap)*
-- [ ] Decision Trees
+- [ ] Decision Trees *(next topic in roadmap)*
 - [ ] Random Forest
 - [ ] Support Vector Machines (SVM)
 - [ ] K-Nearest Neighbors (KNN)
