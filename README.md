@@ -66,7 +66,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 | **Gradient Boosting** | Sequential boosting over residual errors | [Supervised-Learning/Gradient-Boosting](Supervised-Learning/Gradient-Boosting/README.md) | Planned |
 | **XGBoost** | Regularized gradient boosting for tabular data | [Supervised-Learning/XGBoost](Supervised-Learning/XGBoost/README.md) | Planned |
 | **Support Vector Machines (SVM)** | Margin maximization and kernel methods | [Supervised-Learning/SVM](Supervised-Learning/SVM/README.md) | Planned |
-| **K-Nearest Neighbors (KNN)** | Distance-based non-parametric learning | [Supervised-Learning/KNN](Supervised-Learning/KNN/README.md) | Planned |
+| **K-Nearest Neighbors (KNN)** | Classification & regression, distances, scaling, tuning, NumPy and production pipelines | [Supervised-Learning/KNN](Supervised-Learning/KNN/README.md) | Complete |
 | **Naive Bayes** | Probabilistic classification using Bayes' theorem | [Supervised-Learning/Naive-Bayes](Supervised-Learning/Naive-Bayes/README.md) | Planned |
 
 ### Unsupervised Learning
@@ -105,7 +105,7 @@ ML/
 │   ├── Gradient-Boosting/             # Planned module placeholder
 │   ├── XGBoost/                       # Planned module placeholder
 │   ├── SVM/                           # Planned module placeholder
-│   ├── KNN/                           # Planned module placeholder
+│   ├── KNN/                           # Complete module (classification & regression)
 │   └── Naive-Bayes/                   # Planned module placeholder
 └── Unsupervised-Learning/             # Planned unsupervised ML modules
 ```
@@ -242,19 +242,19 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (6 Modules)
+### Completed (7 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
 - [x] Lasso Regression (L1 Regularization)
 - [x] Elastic Net (L1 + L2 Regularization)
 - [x] Logistic Regression
+- [x] K-Nearest Neighbors (KNN)
 
 ### Upcoming / Planned
 - [ ] Decision Trees *(next topic in roadmap)*
 - [ ] Random Forest
 - [ ] Support Vector Machines (SVM)
-- [ ] K-Nearest Neighbors (KNN)
 - [ ] Naive Bayes
 - [ ] Gradient Boosting & XGBoost
 - [ ] Unsupervised Learning
