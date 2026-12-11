@@ -1,0 +1,36 @@
+{
+  "rows": 100,
+  "numeric_mean_shift_std": {
+    "income": 0.021582500167638182,
+    "debt_ratio": 0.09461067100298987,
+    "credit_score": 0.04531072923731795
+  },
+  "unseen_category_rate": {
+    "employment": 0.0
+  },
+  "missing_rate_change": {
+    "income": 0.010000000000000002,
+    "debt_ratio": -0.04,
+    "credit_score": -0.03333333333333333,
+    "employment": 0.006666666666666668
+  },
+  "alerts": [],
+  "labeled_batch_performance": {
+    "accuracy": 0.81,
+    "precision_macro": 0.8111111111111111,
+    "recall_macro": 0.8084935897435898,
+    "f1_macro": 0.8090644156366193,
+    "confusion_matrix": [
+      [
+        44,
+        8
+      ],
+      [
+        11,
+        37
+      ]
+    ],
+    "roc_auc": 0.9138621794871795,
+    "log_loss": 0.37670313998092125
+  }
+}

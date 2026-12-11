@@ -1,0 +1,25 @@
+{
+  "accuracy": 0.81,
+  "precision_macro": 0.8111111111111111,
+  "recall_macro": 0.8084935897435898,
+  "f1_macro": 0.8090644156366193,
+  "confusion_matrix": [
+    [
+      44,
+      8
+    ],
+    [
+      11,
+      37
+    ]
+  ],
+  "roc_auc": 0.9138621794871795,
+  "log_loss": 0.37670313998092125,
+  "best_params": {
+    "tree__ccp_alpha": 0.0,
+    "tree__max_depth": 4,
+    "tree__min_samples_leaf": 8
+  },
+  "cv_f1_macro": 0.8227629355379775,
+  "sklearn_version": "1.4.2"
+}

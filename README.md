@@ -61,7 +61,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 | **Lasso Regression (L1)** | L1 penalty, Coordinate Descent, soft-thresholding, automatic feature selection | [Supervised-Learning/Lasso-Regression](Supervised-Learning/Lasso-Regression/README.md) | Complete |
 | **Elastic Net (L1 + L2)** | Combined L1 + L2 penalty, `l1_ratio` tuning, 4-model regularization comparison | [Supervised-Learning/Elastic-Net](Supervised-Learning/Elastic-Net/README.md) | Complete |
 | **Logistic Regression** | Binary & multiclass classification, sigmoid, log loss, decision boundaries | [Supervised-Learning/Logistic-Regression](Supervised-Learning/Logistic-Regression/README.md) | Complete |
-| **Decision Tree** | Tree-based splitting, impurity criteria, pruning | [Supervised-Learning/Decision-Tree](Supervised-Learning/Decision-Tree/README.md) | Planned |
+| **Decision Tree** | Classification & regression, impurity/gain, pruning, mixed-data pipelines and monitoring | [Supervised-Learning/Decision-Tree](Supervised-Learning/Decision-Tree/README.md) | Complete |
 | **Random Forest** | Bagging and ensemble decision trees | [Supervised-Learning/Random-Forest](Supervised-Learning/Random-Forest/README.md) | Planned |
 | **Gradient Boosting** | Sequential boosting over residual errors | [Supervised-Learning/Gradient-Boosting](Supervised-Learning/Gradient-Boosting/README.md) | Planned |
 | **XGBoost** | Regularized gradient boosting for tabular data | [Supervised-Learning/XGBoost](Supervised-Learning/XGBoost/README.md) | Planned |
@@ -100,7 +100,7 @@ ML/
 │   ├── Lasso-Regression/              # Complete module
 │   ├── Elastic-Net/                   # Complete module
 │   ├── Logistic-Regression/           # Complete module (theory, from-scratch, sklearn, production)
-│   ├── Decision-Tree/                 # Planned module placeholder
+│   ├── Decision-Tree/                 # Complete module (splitting, pruning, mixed-data pipelines)
 │   ├── Random-Forest/                 # Planned module placeholder
 │   ├── Gradient-Boosting/             # Planned module placeholder
 │   ├── XGBoost/                       # Planned module placeholder
@@ -242,7 +242,7 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (7 Modules)
+### Completed (8 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
@@ -250,9 +250,9 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 - [x] Elastic Net (L1 + L2 Regularization)
 - [x] Logistic Regression
 - [x] K-Nearest Neighbors (KNN)
+- [x] Decision Trees
 
 ### Upcoming / Planned
-- [ ] Decision Trees *(next topic in roadmap)*
 - [ ] Random Forest
 - [ ] Support Vector Machines (SVM)
 - [ ] Naive Bayes
