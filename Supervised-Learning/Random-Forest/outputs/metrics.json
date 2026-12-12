@@ -1,0 +1,32 @@
+{
+  "accuracy": 0.85,
+  "precision_macro": 0.8541411668706651,
+  "recall_macro": 0.8477564102564102,
+  "f1_macro": 0.8487750781328763,
+  "confusion_matrix": [
+    [
+      47,
+      5
+    ],
+    [
+      10,
+      38
+    ]
+  ],
+  "roc_auc": 0.9511217948717948,
+  "log_loss": 0.3756823455993187,
+  "best_params": {
+    "forest__max_depth": 4,
+    "forest__max_features": "sqrt",
+    "forest__min_samples_leaf": 6
+  },
+  "cv_f1_macro": 0.8428841281564053,
+  "model_version": "rf-loan-v1",
+  "versions": {
+    "python": "3.12.10",
+    "sklearn": "1.4.2",
+    "numpy": "2.5.2",
+    "pandas": "2.3.3",
+    "joblib": "1.5.2"
+  }
+}

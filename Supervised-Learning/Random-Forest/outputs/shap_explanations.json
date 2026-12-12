@@ -1,0 +1,35 @@
+[
+  {
+    "base_probability": 0.4701230977888477,
+    "probability": 0.8439287087616346,
+    "shap_values": {
+      "income": 0.04566783827612942,
+      "debt_ratio": 0.17185007226456916,
+      "credit_score": 0.1590213796405904,
+      "employment": -0.002733679208502084
+    },
+    "additivity_error": -1.1102230246251565e-16
+  },
+  {
+    "base_probability": 0.4701230977888477,
+    "probability": 0.11197841362541455,
+    "shap_values": {
+      "income": -0.087413521153405,
+      "debt_ratio": 0.07954497335622664,
+      "credit_score": -0.34160329114304505,
+      "employment": -0.008672845223209737
+    },
+    "additivity_error": 0.0
+  },
+  {
+    "base_probability": 0.4701230977888477,
+    "probability": 0.14717674355050453,
+    "shap_values": {
+      "income": 0.013861263135680844,
+      "debt_ratio": -0.01619683647201868,
+      "credit_score": -0.3543005339864347,
+      "employment": 0.033689753084429404
+    },
+    "additivity_error": 5.551115123125783e-17
+  }
+]

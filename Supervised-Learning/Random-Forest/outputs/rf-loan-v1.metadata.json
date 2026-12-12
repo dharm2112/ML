@@ -1,0 +1,31 @@
+{
+  "model_version": "rf-loan-v1",
+  "schema_version": 1,
+  "schema": {
+    "numeric": [
+      "income",
+      "debt_ratio",
+      "credit_score"
+    ],
+    "categorical": [
+      "employment"
+    ],
+    "target": "approved",
+    "task": "classification"
+  },
+  "best_params": {
+    "forest__max_depth": 4,
+    "forest__max_features": "sqrt",
+    "forest__min_samples_leaf": 6
+  },
+  "cv_f1_macro": 0.8428841281564053,
+  "seed": 42,
+  "versions": {
+    "python": "3.12.10",
+    "sklearn": "1.4.2",
+    "numpy": "2.5.2",
+    "pandas": "2.3.3",
+    "joblib": "1.5.2"
+  },
+  "training_sha256": "6b05759d25f88a2ee429abeb0ca68486f453f72980a078820840c0b644082bf6"
+}

@@ -62,7 +62,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 | **Elastic Net (L1 + L2)** | Combined L1 + L2 penalty, `l1_ratio` tuning, 4-model regularization comparison | [Supervised-Learning/Elastic-Net](Supervised-Learning/Elastic-Net/README.md) | Complete |
 | **Logistic Regression** | Binary & multiclass classification, sigmoid, log loss, decision boundaries | [Supervised-Learning/Logistic-Regression](Supervised-Learning/Logistic-Regression/README.md) | Complete |
 | **Decision Tree** | Classification & regression, impurity/gain, pruning, mixed-data pipelines and monitoring | [Supervised-Learning/Decision-Tree](Supervised-Learning/Decision-Tree/README.md) | Complete |
-| **Random Forest** | Bagging and ensemble decision trees | [Supervised-Learning/Random-Forest](Supervised-Learning/Random-Forest/README.md) | Planned |
+| **Random Forest** | Bootstrap, node-level feature sampling, OOB, importance, ten projects and versioned pipelines | [Supervised-Learning/Random-Forest](Supervised-Learning/Random-Forest/README.md) | Complete |
 | **Gradient Boosting** | Sequential boosting over residual errors | [Supervised-Learning/Gradient-Boosting](Supervised-Learning/Gradient-Boosting/README.md) | Planned |
 | **XGBoost** | Regularized gradient boosting for tabular data | [Supervised-Learning/XGBoost](Supervised-Learning/XGBoost/README.md) | Planned |
 | **Support Vector Machines (SVM)** | Margin maximization and kernel methods | [Supervised-Learning/SVM](Supervised-Learning/SVM/README.md) | Planned |
@@ -101,7 +101,7 @@ ML/
 │   ├── Elastic-Net/                   # Complete module
 │   ├── Logistic-Regression/           # Complete module (theory, from-scratch, sklearn, production)
 │   ├── Decision-Tree/                 # Complete module (splitting, pruning, mixed-data pipelines)
-│   ├── Random-Forest/                 # Planned module placeholder
+│   ├── Random-Forest/                 # Complete module (bootstrap, OOB, inspection, production)
 │   ├── Gradient-Boosting/             # Planned module placeholder
 │   ├── XGBoost/                       # Planned module placeholder
 │   ├── SVM/                           # Planned module placeholder
@@ -242,7 +242,7 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (8 Modules)
+### Completed (9 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
@@ -251,9 +251,9 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 - [x] Logistic Regression
 - [x] K-Nearest Neighbors (KNN)
 - [x] Decision Trees
+- [x] Random Forest
 
 ### Upcoming / Planned
-- [ ] Random Forest
 - [ ] Support Vector Machines (SVM)
 - [ ] Naive Bayes
 - [ ] Gradient Boosting & XGBoost
