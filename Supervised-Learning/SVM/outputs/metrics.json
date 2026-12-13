@@ -1,0 +1,108 @@
+{
+  "rows": 143,
+  "positive_rate": 0.3706293706293706,
+  "mean_shift_sd": {
+    "mean radius": 0.044944096896060534,
+    "mean texture": 0.1022895643994367,
+    "mean perimeter": 0.036148868794974184,
+    "mean area": 0.057170988339783735,
+    "mean smoothness": 0.10056884329844991,
+    "mean compactness": 0.10385298246086799,
+    "mean concavity": 0.0016840834724251613,
+    "mean concave points": 0.0014890280901723506,
+    "mean symmetry": 0.031212800916394456,
+    "mean fractal dimension": 0.09574352863649743,
+    "radius error": 0.08721676510152922,
+    "texture error": 0.07380478012735067,
+    "perimeter error": 0.06632758010546021,
+    "area error": 0.08775472247955764,
+    "smoothness error": 0.18789318022676216,
+    "compactness error": 0.10172329852188433,
+    "concavity error": 0.012015933663721402,
+    "concave points error": 0.1125848190165187,
+    "symmetry error": 0.11137251895047474,
+    "fractal dimension error": 0.07237749857812138,
+    "worst radius": 0.07832620416487074,
+    "worst texture": 0.1100531508261861,
+    "worst perimeter": 0.07421674356691747,
+    "worst area": 0.08384728566277276,
+    "worst smoothness": 0.021855940028462674,
+    "worst compactness": 0.042545288735818275,
+    "worst concavity": 0.031281907057356076,
+    "worst concave points": 0.04055722222977183,
+    "worst symmetry": 0.0432510192910623,
+    "worst fractal dimension": 0.018160196253316944
+  },
+  "missing_rates": {
+    "mean radius": 0.0,
+    "mean texture": 0.0,
+    "mean perimeter": 0.0,
+    "mean area": 0.0,
+    "mean smoothness": 0.0,
+    "mean compactness": 0.0,
+    "mean concavity": 0.0,
+    "mean concave points": 0.0,
+    "mean symmetry": 0.0,
+    "mean fractal dimension": 0.0,
+    "radius error": 0.0,
+    "texture error": 0.0,
+    "perimeter error": 0.0,
+    "area error": 0.0,
+    "smoothness error": 0.0,
+    "compactness error": 0.0,
+    "concavity error": 0.0,
+    "concave points error": 0.0,
+    "symmetry error": 0.0,
+    "fractal dimension error": 0.0,
+    "worst radius": 0.0,
+    "worst texture": 0.0,
+    "worst perimeter": 0.0,
+    "worst area": 0.0,
+    "worst smoothness": 0.0,
+    "worst compactness": 0.0,
+    "worst concavity": 0.0,
+    "worst concave points": 0.0,
+    "worst symmetry": 0.0,
+    "worst fractal dimension": 0.0
+  },
+  "review": [],
+  "classification": {
+    "0": {
+      "precision": 0.9888888888888889,
+      "recall": 0.9888888888888889,
+      "f1-score": 0.9888888888888889,
+      "support": 90.0
+    },
+    "1": {
+      "precision": 0.9811320754716981,
+      "recall": 0.9811320754716981,
+      "f1-score": 0.9811320754716981,
+      "support": 53.0
+    },
+    "accuracy": 0.986013986013986,
+    "macro avg": {
+      "precision": 0.9850104821802935,
+      "recall": 0.9850104821802935,
+      "f1-score": 0.9850104821802935,
+      "support": 143.0
+    },
+    "weighted avg": {
+      "precision": 0.986013986013986,
+      "recall": 0.986013986013986,
+      "f1-score": 0.986013986013986,
+      "support": 143.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      89,
+      1
+    ],
+    [
+      1,
+      52
+    ]
+  ],
+  "roc_auc": 0.9970649895178197,
+  "average_precision": 0.9959275920472075
+}

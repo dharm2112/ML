@@ -65,7 +65,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 | **Random Forest** | Bootstrap, node-level feature sampling, OOB, importance, ten projects and versioned pipelines | [Supervised-Learning/Random-Forest](Supervised-Learning/Random-Forest/README.md) | Complete |
 | **Gradient Boosting** | Sequential boosting over residual errors | [Supervised-Learning/Gradient-Boosting](Supervised-Learning/Gradient-Boosting/README.md) | Planned |
 | **XGBoost** | Regularized gradient boosting for tabular data | [Supervised-Learning/XGBoost](Supervised-Learning/XGBoost/README.md) | Planned |
-| **Support Vector Machines (SVM)** | Margin maximization and kernel methods | [Supervised-Learning/SVM](Supervised-Learning/SVM/README.md) | Planned |
+| **Support Vector Machines (SVM)** | Margins, kernels, NumPy optimization, SVR and calibrated classification | [Supervised-Learning/SVM](Supervised-Learning/SVM/README.md) | Complete |
 | **K-Nearest Neighbors (KNN)** | Classification & regression, distances, scaling, tuning, NumPy and production pipelines | [Supervised-Learning/KNN](Supervised-Learning/KNN/README.md) | Complete |
 | **Naive Bayes** | Probabilistic classification using Bayes' theorem | [Supervised-Learning/Naive-Bayes](Supervised-Learning/Naive-Bayes/README.md) | Planned |
 
@@ -104,7 +104,7 @@ ML/
 │   ├── Random-Forest/                 # Complete module (bootstrap, OOB, inspection, production)
 │   ├── Gradient-Boosting/             # Planned module placeholder
 │   ├── XGBoost/                       # Planned module placeholder
-│   ├── SVM/                           # Planned module placeholder
+│   ├── SVM/                           # Complete module (classification, SVR and novelty detection)
 │   ├── KNN/                           # Complete module (classification & regression)
 │   └── Naive-Bayes/                   # Planned module placeholder
 └── Unsupervised-Learning/             # Planned unsupervised ML modules
@@ -220,6 +220,10 @@ Follow the completed modules in order to build concepts progressively:
 4. **[Lasso Regression (L1)](Supervised-Learning/Lasso-Regression/README.md)** — Learn Coordinate Descent, soft-thresholding, and automatic feature selection.
 5. **[Elastic Net (L1 + L2)](Supervised-Learning/Elastic-Net/README.md)** — Combine L1 + L2 penalties, tune `alpha` and `l1_ratio` with `GridSearchCV`, and compare all four models.
 6. **[Logistic Regression](Supervised-Learning/Logistic-Regression/README.md)** — Master binary & multiclass classification, sigmoid, odds/log-odds, Log Loss, Gradient Descent, regularization (`C`), and threshold tuning.
+7. **[KNN](Supervised-Learning/KNN/README.md)** — Explore distance, scaling and local prediction.
+8. **[Decision Trees](Supervised-Learning/Decision-Tree/README.md)** — Learn split criteria and pruning.
+9. **[Random Forest](Supervised-Learning/Random-Forest/README.md)** — Combine randomized trees and inspect out-of-bag predictions.
+10. **[Support Vector Machines](Supervised-Learning/SVM/README.md)** — Derive the margin, train a linear classifier and explore kernels and regression.
 
 ---
 
@@ -242,7 +246,7 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (9 Modules)
+### Completed (10 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
@@ -252,9 +256,9 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 - [x] K-Nearest Neighbors (KNN)
 - [x] Decision Trees
 - [x] Random Forest
+- [x] Support Vector Machines (SVM)
 
 ### Upcoming / Planned
-- [ ] Support Vector Machines (SVM)
 - [ ] Naive Bayes
 - [ ] Gradient Boosting & XGBoost
 - [ ] Unsupervised Learning
