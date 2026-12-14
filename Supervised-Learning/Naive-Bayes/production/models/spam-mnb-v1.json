@@ -1,0 +1,16 @@
+{
+  "version": "spam-mnb-v1",
+  "seed": 42,
+  "sklearn": "1.4.2",
+  "corpus_sha256": "ab05c80f962911d44e2f3f508c0d87dc54bbc707ba864759c39dc3b2a8abf44d",
+  "best_params": {
+    "nb__alpha": 0.5,
+    "nb__fit_prior": true
+  },
+  "cv_macro_f1": 1.0,
+  "training_spam_rate": 0.25,
+  "classes": [
+    "ham",
+    "spam"
+  ]
+}

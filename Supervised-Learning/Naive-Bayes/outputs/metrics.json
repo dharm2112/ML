@@ -1,0 +1,47 @@
+{
+  "rows": 12,
+  "version": "spam-mnb-v1",
+  "no_known_terms_rate": 0.0,
+  "predicted_spam_rate": 0.3333333333333333,
+  "training_spam_rate": 0.25,
+  "report": {
+    "ham": {
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.9411764705882353,
+      "support": 9.0
+    },
+    "spam": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 3.0
+    },
+    "accuracy": 0.9166666666666666,
+    "macro avg": {
+      "precision": 0.875,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.8991596638655461,
+      "support": 12.0
+    },
+    "weighted avg": {
+      "precision": 0.9375,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9201680672268907,
+      "support": 12.0
+    }
+  },
+  "matrix": [
+    [
+      8,
+      1
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "auc": 1.0,
+  "average_precision": 1.0,
+  "log_loss": 0.13329022146744243
+}

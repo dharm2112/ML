@@ -67,7 +67,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 | **XGBoost** | Regularized gradient boosting for tabular data | [Supervised-Learning/XGBoost](Supervised-Learning/XGBoost/README.md) | Planned |
 | **Support Vector Machines (SVM)** | Margins, kernels, NumPy optimization, SVR and calibrated classification | [Supervised-Learning/SVM](Supervised-Learning/SVM/README.md) | Complete |
 | **K-Nearest Neighbors (KNN)** | Classification & regression, distances, scaling, tuning, NumPy and production pipelines | [Supervised-Learning/KNN](Supervised-Learning/KNN/README.md) | Complete |
-| **Naive Bayes** | Probabilistic classification using Bayes' theorem | [Supervised-Learning/Naive-Bayes](Supervised-Learning/Naive-Bayes/README.md) | Planned |
+| **Naive Bayes** | Five variants, NumPy implementations, text and numeric projects, spam API | [Supervised-Learning/Naive-Bayes](Supervised-Learning/Naive-Bayes/README.md) | Complete |
 
 ### Unsupervised Learning
 
@@ -106,7 +106,7 @@ ML/
 │   ├── XGBoost/                       # Planned module placeholder
 │   ├── SVM/                           # Complete module (classification, SVR and novelty detection)
 │   ├── KNN/                           # Complete module (classification & regression)
-│   └── Naive-Bayes/                   # Planned module placeholder
+│   └── Naive-Bayes/                   # Five classifiers and three projects
 └── Unsupervised-Learning/             # Planned unsupervised ML modules
 ```
 
@@ -224,6 +224,7 @@ Follow the completed modules in order to build concepts progressively:
 8. **[Decision Trees](Supervised-Learning/Decision-Tree/README.md)** — Learn split criteria and pruning.
 9. **[Random Forest](Supervised-Learning/Random-Forest/README.md)** — Combine randomized trees and inspect out-of-bag predictions.
 10. **[Support Vector Machines](Supervised-Learning/SVM/README.md)** — Derive the margin, train a linear classifier and explore kernels and regression.
+11. **[Naive Bayes](Supervised-Learning/Naive-Bayes/README.md)** — Derive posterior probabilities, compare five likelihood models and build a spam filter.
 
 ---
 
@@ -246,7 +247,7 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (10 Modules)
+### Completed (11 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
@@ -257,9 +258,9 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 - [x] Decision Trees
 - [x] Random Forest
 - [x] Support Vector Machines (SVM)
+- [x] Naive Bayes
 
 ### Upcoming / Planned
-- [ ] Naive Bayes
 - [ ] Gradient Boosting & XGBoost
 - [ ] Unsupervised Learning
 
