@@ -1,0 +1,22 @@
+{
+  "GradientBoostingClassifier": {
+    "accuracy": 0.8838888888888888,
+    "seconds": 1.2103775000432506,
+    "traced_MiB": 1.319911003112793
+  },
+  "HistGradientBoostingClassifier": {
+    "accuracy": 0.87,
+    "seconds": 0.10146009991876781,
+    "traced_MiB": 0.9140386581420898
+  },
+  "GradientBoostingRegressor": {
+    "r2": 0.8198242732286967,
+    "seconds": 1.5097644999623299,
+    "traced_MiB": 0.8877277374267578
+  },
+  "HistGradientBoostingRegressor": {
+    "r2": 0.82023017511951,
+    "seconds": 0.10478499997407198,
+    "traced_MiB": 0.7947540283203125
+  }
+}

@@ -7,7 +7,7 @@
 
 Machine Learning Algorithms: From Scratch, Scikit-learn & Production Implementations.
 
-This repository is a structured, hands-on Machine Learning learning workspace and engineering portfolio. Every completed topic bridges **mathematical theory**, **pure NumPy from-scratch implementations**, **Scikit-learn workflows**, **visualizations**, and **production-ready modular pipelines** verified with automated `pytest` tests.
+This repository is a hands-on machine learning workspace and engineering portfolio. Completed modules combine **mathematical theory**, **NumPy implementations**, **scikit-learn workflows**, **visualizations**, and **modular pipelines** verified with automated `pytest` tests.
 
 ---
 
@@ -63,7 +63,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 | **Logistic Regression** | Binary & multiclass classification, sigmoid, log loss, decision boundaries | [Supervised-Learning/Logistic-Regression](Supervised-Learning/Logistic-Regression/README.md) | Complete |
 | **Decision Tree** | Classification & regression, impurity/gain, pruning, mixed-data pipelines and monitoring | [Supervised-Learning/Decision-Tree](Supervised-Learning/Decision-Tree/README.md) | Complete |
 | **Random Forest** | Bootstrap, node-level feature sampling, OOB, importance, ten projects and versioned pipelines | [Supervised-Learning/Random-Forest](Supervised-Learning/Random-Forest/README.md) | Complete |
-| **Gradient Boosting** | Sequential boosting over residual errors | [Supervised-Learning/Gradient-Boosting](Supervised-Learning/Gradient-Boosting/README.md) | Planned |
+| **Gradient Boosting** | Functional gradients, classic and histogram trees, three projects and a [boosting reference guide](Supervised-Learning/Gradient-Boosting/README.md#boosting-algorithms-and-references) | [Supervised-Learning/Gradient-Boosting](Supervised-Learning/Gradient-Boosting/README.md) | Complete |
 | **XGBoost** | Regularized gradient boosting for tabular data | [Supervised-Learning/XGBoost](Supervised-Learning/XGBoost/README.md) | Planned |
 | **Support Vector Machines (SVM)** | Margins, kernels, NumPy optimization, SVR and calibrated classification | [Supervised-Learning/SVM](Supervised-Learning/SVM/README.md) | Complete |
 | **K-Nearest Neighbors (KNN)** | Classification & regression, distances, scaling, tuning, NumPy and production pipelines | [Supervised-Learning/KNN](Supervised-Learning/KNN/README.md) | Complete |
@@ -102,7 +102,7 @@ ML/
 │   ├── Logistic-Regression/           # Complete module (theory, from-scratch, sklearn, production)
 │   ├── Decision-Tree/                 # Complete module (splitting, pruning, mixed-data pipelines)
 │   ├── Random-Forest/                 # Complete module (bootstrap, OOB, inspection, production)
-│   ├── Gradient-Boosting/             # Planned module placeholder
+│   ├── Gradient-Boosting/             # 22 lessons, three projects and a churn API
 │   ├── XGBoost/                       # Planned module placeholder
 │   ├── SVM/                           # Complete module (classification, SVR and novelty detection)
 │   ├── KNN/                           # Complete module (classification & regression)
@@ -114,7 +114,7 @@ ML/
 
 ## What Will You Find Inside Each Topic?
 
-Every completed topic folder follows a consistent 7-part layout:
+[Gradient Boosting](Supervised-Learning/Gradient-Boosting/README.md) uses 22 numbered lesson folders. Most other completed modules follow this seven-part layout.
 
 | Subfolder | Contents |
 | :--- | :--- |
@@ -225,6 +225,7 @@ Follow the completed modules in order to build concepts progressively:
 9. **[Random Forest](Supervised-Learning/Random-Forest/README.md)** — Combine randomized trees and inspect out-of-bag predictions.
 10. **[Support Vector Machines](Supervised-Learning/SVM/README.md)** — Derive the margin, train a linear classifier and explore kernels and regression.
 11. **[Naive Bayes](Supervised-Learning/Naive-Bayes/README.md)** — Derive posterior probabilities, compare five likelihood models and build a spam filter.
+12. **[Gradient Boosting](Supervised-Learning/Gradient-Boosting/README.md)** — Derive loss gradients, implement sequential tree fitting and deploy a local churn model.
 
 ---
 
@@ -247,7 +248,7 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (11 Modules)
+### Completed (12 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
@@ -259,9 +260,10 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 - [x] Random Forest
 - [x] Support Vector Machines (SVM)
 - [x] Naive Bayes
+- [x] Gradient Boosting
 
 ### Upcoming / Planned
-- [ ] Gradient Boosting & XGBoost
+- [ ] AdaBoost, XGBoost, LightGBM and CatBoost
 - [ ] Unsupervised Learning
 
 ---
