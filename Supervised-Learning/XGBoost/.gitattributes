@@ -1,0 +1,3 @@
+24_Production/models/**/model.json -text
+*.ubj binary
+23_Projects/data/*.csv -text

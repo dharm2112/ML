@@ -1,0 +1,56 @@
+{
+  "gain": {
+    "tenure_months": 2.132124423980713,
+    "monthly_charge": 4.8273420333862305,
+    "support_calls": 3.4883522987365723,
+    "contract": 4.569793701171875,
+    "calls_per_month": 10.277339935302734
+  },
+  "weight": {
+    "tenure_months": 15.0,
+    "monthly_charge": 33.0,
+    "support_calls": 10.0,
+    "contract": 22.0,
+    "calls_per_month": 25.0
+  },
+  "cover": {
+    "tenure_months": 20.351987838745117,
+    "monthly_charge": 28.483854293823242,
+    "support_calls": 40.62956619262695,
+    "contract": 39.583133697509766,
+    "calls_per_month": 45.31475067138672
+  },
+  "total_gain": {
+    "tenure_months": 31.98186492919922,
+    "monthly_charge": 159.3022918701172,
+    "support_calls": 34.883522033691406,
+    "contract": 100.53546142578125,
+    "calls_per_month": 256.9335021972656
+  },
+  "total_cover": {
+    "tenure_months": 305.2798156738281,
+    "monthly_charge": 939.9671630859375,
+    "support_calls": 406.295654296875,
+    "contract": 870.8289794921875,
+    "calls_per_month": 1132.8687744140625
+  },
+  "permutation": {
+    "tenure_months": 0.0665453686397522,
+    "monthly_charge": 0.07081141068506983,
+    "support_calls": 0.15728831133618945,
+    "contract": 0.09905667461827392
+  },
+  "row_zero": {
+    "base": -0.8280103802680969,
+    "contributions": {
+      "tenure_months": -0.5307813882827759,
+      "monthly_charge": 0.60463947057724,
+      "support_calls": -0.13560649752616882,
+      "contract": -0.06415160745382309,
+      "calls_per_month": -1.6393190622329712
+    },
+    "margin": -2.5932297706604004,
+    "probability": 0.06957541406154633,
+    "actual": 0
+  }
+}
