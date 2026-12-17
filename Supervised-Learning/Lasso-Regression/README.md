@@ -1,24 +1,32 @@
 # Lasso Regression (L1 Regularization)
 
-Lasso (**Least Absolute Shrinkage and Selection Operator**) Regression is a regularized version of Linear Regression that adds an **L1 penalty** (the sum of absolute feature coefficients) to the loss function.
+Fit a house price model and inspect which coefficients reach zero as the L1 penalty grows.
 
-$$J(\beta) = \text{MSE} + \lambda \sum_{j=1}^{p} |\beta_j|$$
+[Quick start](#quick-start) · [Core idea](#core-idea) · [Learning path](#learning-path) · [Module structure](#module-structure) · [Examples and visualizations](#examples-and-visualizations) · [Production and testing](#production-and-testing) · [Interview preparation](#interview-preparation) · [References](#references)
 
-Its defining property: **Lasso can shrink irrelevant feature coefficients to exactly zero**, performing automatic feature selection.
+## Quick start
 
----
+Use Python 3.12 in a virtual environment. Start at the repository root.
 
-## Why Lasso Regression?
+```bash
+cd Supervised-Learning/Lasso-Regression
+python -m pip install -r production/requirements.txt matplotlib
+python examples/basic_example.py
+```
 
-When a dataset contains many features—some meaningful and some noisy or irrelevant (e.g., `decorative_index`, `wall_color`, `random_id`)—Lasso:
+Run the remaining commands from `Supervised-Learning/Lasso-Regression`.
 
-- Shrinks coefficients toward zero.
-- Sets weak or irrelevant coefficients to **exact `0.0`**, producing simpler, sparse models.
-- Helps identify which features actually drive predictions.
+## Core idea
 
----
+Lasso stands for Least Absolute Shrinkage and Selection Operator. It adds an L1 penalty to the squared-error objective.
 
-## What You Will Learn
+$$J(\beta)=\frac{1}{2}\text{MSE}+\alpha\sum_{j=1}^{p}|\beta_j|$$
+
+Increasing `alpha` can set coefficients exactly to zero. Compare the selected housing features across folds, especially when several columns describe similar aspects of a property.
+
+## Learning path
+
+Start with [theory](theory/concepts.md), then compare the [from-scratch implementation](from-scratch/README.md) with the [scikit-learn implementation](sklearn/README.md).
 
 This module provides three complementary implementations:
 
@@ -26,61 +34,53 @@ This module provides three complementary implementations:
 - **Scikit-learn** ([`sklearn/`](sklearn/)): Compare OLS (`LinearRegression`) vs. `Lasso` across multiple `alpha` values, inspect zeroed-out coefficients, and tune `alpha` with `GridSearchCV` + `Pipeline`.
 - **Production-Oriented** ([`production/`](production/)): Modular `Pipeline` (`StandardScaler` -> `Lasso`), centralized config, input validation, `GridSearchCV` tuning, artifact serialization, and `pytest` test suite.
 
----
+## Module structure
 
-## Repository Structure
+| Location | What to explore |
+|---|---|
+| [theory/](theory/) | Complete notes on L1 math, sparsity geometry, feature selection, and interview Q&A |
+| [from-scratch/](from-scratch/) | NumPy Coordinate Descent implementation with soft-thresholding |
+| [sklearn/](sklearn/) | Scikit-learn Lasso, alpha sweep, and `GridSearchCV` pipeline |
+| [examples/](examples/) | Minimal runnable beginner scripts |
+| [datasets/](datasets/) | House Price Prediction train, test, and sample inference CSVs |
+| [outputs/](outputs/) | Evaluation metrics, predictions, and visualization plots |
+| [production/](production/) | Modular ML `Pipeline` project with `pytest` tests and serialized bundle |
 
-| Folder | Purpose |
-| :--- | :--- |
-| `theory/` | Complete notes on L1 math, sparsity geometry, feature selection, and interview Q&A |
-| `from-scratch/` | NumPy Coordinate Descent implementation with soft-thresholding |
-| `sklearn/` | Scikit-learn Lasso, alpha sweep, and `GridSearchCV` pipeline |
-| `production/` | Modular ML `Pipeline` project with `pytest` tests and serialized bundle |
-| `datasets/` | House Price Prediction train, test, and sample inference CSVs |
-| `outputs/` | Evaluation metrics, predictions, and visualization plots |
-| `examples/` | Minimal runnable beginner scripts |
-
----
-
-## Getting Started
-
-Navigate to this module:
+## Examples and visualizations
 
 ```bash
-cd Supervised-Learning/Lasso-Regression
+python from-scratch/lasso_regression.py
+python sklearn/lasso_regression.py
+python examples/feature_selection.py
+python outputs/visualizations/generate_plots.py
 ```
 
-Install dependencies:
+Compare the paths with [cross-validation RMSE](outputs/visualizations/lasso_cv_rmse.png). When two predictors carry similar information, a zero coefficient alone tells you little about whether the feature is useful.
+
+![Lasso coefficient path](outputs/visualizations/lasso_coefficient_path.png)
+
+## Production and testing
+
+Follow the [production guide](production/README.md) for configuration and input requirements. Train the model before evaluation and prediction.
 
 ```bash
-pip install numpy pandas matplotlib scikit-learn joblib pytest
+cd production
+python -m src.train
+python -m src.evaluate
+python -m src.predict
+python -m pytest -q
+cd ..
 ```
 
-### Run Implementations
+## Interview preparation
 
-- **From Scratch**:
+Open [Interview traps](INTERVIEW_TRAPS.md) for five questions with worked answers and follow-ups. Try this one first.
 
-  ```bash
-  python from-scratch/lasso_regression.py
-  ```
+> What precisely makes a Lasso coefficient zero?
 
-- **Scikit-learn (Alpha Comparison & GridSearchCV)**:
+## References
 
-  ```bash
-  python sklearn/lasso_regression.py
-  ```
+- [Lasso objective and coordinate descent](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Lasso.html)
+- [Feature selection inside validation folds](https://scikit-learn.org/stable/common_pitfalls.html)
 
-- **Examples**:
-
-  ```bash
-  python examples/basic_example.py
-  python examples/feature_selection.py
-  ```
-
-- **Production Pipeline & Tests**: Follow [production/README.md](production/README.md).
-
-- **Generate Visualizations**:
-
-  ```bash
-  python outputs/visualizations/generate_plots.py
-  ```
+[Back to the repository](../../README.md) · [Back to quick start](#quick-start)

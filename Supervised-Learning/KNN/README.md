@@ -1,10 +1,30 @@
 # K-Nearest Neighbors (KNN)
 
+Use nearby observations to predict a class or a number. Explore how distance, scaling and neighborhood size affect the answer.
+
+[Quick start](#quick-start) · [Core idea](#core-idea) · [Learning path](#learning-path) · [Module structure](#module-structure) · [Examples and visualizations](#examples-and-visualizations) · [Production and testing](#production-and-testing) · [Interview preparation](#interview-preparation) · [References](#references)
+
+## Quick start
+
+Use Python 3.12 in a virtual environment. Start at the repository root.
+
+```bash
+cd Supervised-Learning/KNN
+python -m pip install -r production/requirements.txt
+python examples/distance_metrics.py
+```
+
+Run the remaining commands from `Supervised-Learning/KNN`.
+
+## Core idea
+
 KNN is a **supervised, non-parametric, lazy learning algorithm**: store the training examples, find the K closest examples to a new input, then vote for a class or average a numerical target. Its simplicity makes it a useful baseline and a good way to understand distance, scaling, and the bias–variance trade-off.
 
 For a neighborhood $N_K(x)$, uniform classification predicts the most frequent label; uniform regression predicts $\hat y(x)=\frac{1}{K}\sum_{i\in N_K(x)}y_i$. Distance weighting gives nearer examples more influence. There are no gradient updates or learned coefficients.
 
-## What You Will Learn
+## Learning path
+
+Start with [theory](theory/concepts.md), then compare the [from-scratch implementation](from-scratch/README.md) with the [scikit-learn implementation](sklearn/README.md).
 
 Follow **concept → mathematics → manual example → visualization → NumPy → scikit-learn → evaluation → production → project → interview**. All 14 topics from the learning checklist are mapped below; the directory layout matches the completed regression modules in this repository.
 
@@ -25,40 +45,29 @@ Follow **concept → mathematics → manual example → visualization → NumPy 
 | 13. Reusable pipeline, validation, saving, latency | [Production guide](production/README.md) | [Production source](production/src/) |
 | 14. Interview, coding questions, MCQs, revision | [Interview preparation](theory/interview_questions.md) | [Tests](production/tests/) |
 
-## Repository Structure
+## Module structure
 
-| Folder | Purpose |
-| :--- | :--- |
-| `theory/` | Numbered learning guide and interview preparation |
-| `from-scratch/` | NumPy distances, classifier, regressor, deterministic tie rules |
-| `sklearn/` | Minimal library API tour |
-| `examples/` | Distance/scaling exercises, complete projects, advanced experiments |
-| `production/` | Modular preprocessing, tuning, evaluation, inference, tests |
-| `datasets/` | Offline housing CSVs and dataset provenance |
-| `outputs/` | Generated test metrics, predictions and three visualizations |
+| Location | What to explore |
+|---|---|
+| [theory/](theory/) | Numbered learning guide and interview preparation |
+| [from-scratch/](from-scratch/) | NumPy distances, classifier, regressor, deterministic tie rules |
+| [sklearn/](sklearn/) | Minimal library API tour |
+| [examples/](examples/) | Distance/scaling exercises, complete projects, advanced experiments |
+| [datasets/](datasets/) | Offline housing CSVs and dataset provenance |
+| [outputs/](outputs/) | Generated test metrics, predictions and three visualizations |
+| [production/](production/) | Modular preprocessing, tuning, evaluation, inference, tests |
 
-## Getting Started
-
-Run from `Supervised-Learning/KNN` using Python 3.12+:
+## Examples and visualizations
 
 ```bash
-python -m pip install -r production/requirements.txt
 python from-scratch/knn.py
 python sklearn/knn.py
-python examples/distance_metrics.py
 python examples/practical_projects.py
 python examples/advanced_concepts.py
 python outputs/visualizations/generate_plots.py
-cd production
-python -m src.train
-python -m src.evaluate
-python -m src.predict
-python -m pytest -q
 ```
 
-All examples run offline after dependency installation. Seeds and splits are fixed; timing and minor floating-point results depend on hardware and library versions. Generated model files are ignored by Git; train before running evaluation or inference.
-
-## Visual Intuition
+Compare the decision boundaries for several values of K, then check validation error before choosing a neighborhood size.
 
 ![Decision boundaries for small, medium and large K](outputs/visualizations/decision_boundaries.png)
 
@@ -66,6 +75,38 @@ All examples run offline after dependency installation. Seeds and splits are fix
 
 ![Uniform and distance-weighted regression](outputs/visualizations/regression.png)
 
-## Limitations
+See the [output guide](outputs/README.md) for saved results and figures.
 
-This is a complete learning module with a production-oriented local example, not a deployed service. KNN retains training data, can predict slowly, is sensitive to irrelevant features, and does not extrapolate regression targets beyond neighboring target values. Medical and housing datasets here are educational examples, not validated decision systems. See the [production limitations](production/README.md#limitations-and-operational-checks).
+## Production and testing
+
+Follow the [production guide](production/README.md) for configuration and input requirements. Train the model before evaluation and prediction.
+
+```bash
+cd production
+python -m src.train
+python -m src.evaluate
+python -m src.predict
+python -m pytest -q
+cd ..
+```
+
+All examples run offline after dependency installation. Seeds and splits are fixed. Timing and minor floating-point results depend on hardware and library versions. Generated model files are ignored by Git. Train before running evaluation or inference.
+
+### Limitations
+
+KNN retains training data and prediction can be slow. Irrelevant features can distort distances. A weighted average stays within the range of the neighboring targets. The medical and housing exercises use educational data. See the [production limitations](production/README.md#limitations-and-operational-checks).
+
+## Interview preparation
+
+Open [Interview traps](INTERVIEW_TRAPS.md) for five questions with worked answers and follow-ups. Try this one first.
+
+> Can an odd k still give a tie?
+
+Continue with the [module interview questions](theory/interview_questions.md).
+
+## References
+
+- [Nearest-neighbor search and distance weighting](https://scikit-learn.org/stable/modules/neighbors.html)
+- [KNeighborsClassifier and equal-distance ties](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html)
+
+[Back to the repository](../../README.md) · [Back to quick start](#quick-start)

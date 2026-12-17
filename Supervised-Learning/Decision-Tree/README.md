@@ -1,16 +1,36 @@
 # Decision Trees
 
-A **Decision Tree** learns a sequence of if/else questions that partitions data into increasingly homogeneous groups. A classification leaf predicts a class (and class proportions); a regression leaf predicts a number. Training chooses splits greedily by reducing impurity, then limits complexity through stopping rules or pruning.
+Trace a prediction from the root to a leaf, then see how split criteria and pruning change the tree.
 
-For a parent node containing n observations, the basic split calculation is:
+[Quick start](#quick-start) · [Core idea](#core-idea) · [Learning path](#learning-path) · [Module structure](#module-structure) · [Examples and visualizations](#examples-and-visualizations) · [Production and testing](#production-and-testing) · [Interview preparation](#interview-preparation) · [References](#references)
+
+## Quick start
+
+Use Python 3.12 in a virtual environment. Start at the repository root.
+
+```bash
+cd Supervised-Learning/Decision-Tree
+python -m pip install -r production/requirements.txt
+python examples/manual_calculations.py
+```
+
+Run the remaining commands from `Supervised-Learning/Decision-Tree`.
+
+## Core idea
+
+A **Decision Tree** learns a sequence of if/else questions that partitions data into increasingly homogeneous groups. A classification leaf predicts a class and class proportions. A regression leaf predicts a number. Training chooses splits greedily by reducing impurity, then limits complexity through stopping rules or pruning.
+
+For a parent node containing n observations, the basic split calculation uses the weighted impurity reduction.
 
 $$\Delta I=I(\text{parent})-\frac{n_L}{n}I(L)-\frac{n_R}{n}I(R)$$
 
-The best available split has the largest acceptable reduction. This module explains **why that calculation works**, implements it in NumPy, applies scikit-learn, and carries a mixed-data project through training, evaluation, saving, inference, explanation and batch monitoring.
+Choose the split with the largest reduction that satisfies the stopping rules. This module explains **why that calculation works**, implements it in NumPy, applies scikit-learn, and carries a mixed-data project through training, evaluation, saving, inference, explanation and batch monitoring.
 
-## Complete Learning Roadmap
+## Learning path
 
-The same seven-folder layout used in KNN and Logistic Regression holds all **19 topics**. Follow concept → mathematics → manual example → visualization → from scratch → scikit-learn → evaluation → production → project → interview.
+Start with [theory](theory/concepts.md), then compare the [from-scratch implementation](from-scratch/README.md) with the [scikit-learn implementation](sklearn/README.md).
+
+Use the 19 topics below to move from hand calculations to a working classifier or regressor.
 
 | Topic | Reading | Runnable practice |
 | :--- | :--- | :--- |
@@ -34,42 +54,30 @@ The same seven-folder layout used in KNN and Logistic Regression holds all **19 
 | 18. Pipeline, persistence, schema, drift and explanations | [Production guide](production/README.md) | [Production source](production/src/) |
 | 19. Interviews, numerical questions, coding and MCQs | [Interview preparation](theory/interview_questions.md) | [Worked examples](theory/worked_examples.md) |
 
-## Repository Structure
+## Module structure
 
-| Folder | Purpose |
-| :--- | :--- |
-| `theory/` | Complete concept guide, numerical derivations and interview preparation |
-| `from-scratch/` | Dense NumPy classification/regression trees and ASCII visualization |
-| `sklearn/` | Library API tour and exported tree rules |
-| `examples/` | Manual calculations, five projects, pruning and advanced experiments |
-| `production/` | Mixed-data pipeline, training/evaluation/inference, monitoring and tests |
-| `datasets/` | Offline synthetic loan/churn data, housing CSVs, reproducible generator |
-| `outputs/` | Actual metrics, test predictions, monitoring report, tree text and six plots |
+| Location | What to explore |
+|---|---|
+| [theory/](theory/) | Complete concept guide, numerical derivations and interview preparation |
+| [from-scratch/](from-scratch/) | Dense NumPy classification/regression trees and ASCII visualization |
+| [sklearn/](sklearn/) | Library API tour and exported tree rules |
+| [examples/](examples/) | Manual calculations, five projects, pruning and advanced experiments |
+| [datasets/](datasets/) | Offline synthetic loan/churn data, housing CSVs, reproducible generator |
+| [outputs/](outputs/) | Actual metrics, test predictions, monitoring report, tree text and six plots |
+| [production/](production/) | Mixed-data pipeline, training/evaluation/inference, monitoring and tests |
 
-## Getting Started
-
-Use Python 3.12+. From `Supervised-Learning/Decision-Tree`:
+## Examples and visualizations
 
 ```bash
-python -m pip install -r production/requirements.txt
 python from-scratch/decision_tree.py
 python sklearn/decision_tree.py
-python examples/manual_calculations.py
 python examples/practical_projects.py
 python examples/pruning.py
 python examples/advanced_concepts.py
 python outputs/visualizations/generate_plots.py
-cd production
-python -m src.train
-python -m src.evaluate
-python -m src.predict
-python -m src.monitor
-python -m pytest -q
 ```
 
-All datasets are local or bundled with scikit-learn; no downloads are needed after installing dependencies. The CSVs are included. `python datasets/generate_data.py` regenerates only the synthetic loan/churn fixtures with seed 42. Train before loading the Git-ignored Joblib model. Run tests from `production` so the local `src` imports resolve.
-
-## Visual Intuition
+Follow one flower through the Iris tree. Compare shallow and deep trees, then inspect which branches pruning removes.
 
 ![Complete depth-limited Iris decision tree](outputs/visualizations/iris_tree.png)
 
@@ -79,6 +87,37 @@ All datasets are local or bundled with scikit-learn; no downloads are needed aft
 
 The [outputs guide](outputs/README.md) also links depth comparison, learning-curve and regression plots.
 
-## Scope and Limitations
+## Production and testing
 
-The NumPy model teaches greedy numeric splitting; scikit-learn supplies pruning, weighting, categorical preprocessing through pipelines and multi-output examples. The production-oriented example is a local workflow, not a deployed decision service. Loan and churn data are explicitly synthetic; their labels and results demonstrate software mechanics rather than real approval/churn rules. Monitoring is a runnable batch demonstration with heuristic alerts, not a complete monitoring platform.
+Follow the [production guide](production/README.md) for configuration and input requirements. Train the model before evaluation and prediction.
+
+```bash
+cd production
+python -m src.train
+python -m src.evaluate
+python -m src.predict
+python -m src.monitor
+python -m pytest -q
+cd ..
+```
+
+All datasets are local or bundled with scikit-learn. No downloads are needed after installing dependencies. The CSVs are included. `python datasets/generate_data.py` regenerates only the synthetic loan/churn fixtures with seed 42. Train before loading the Git-ignored Joblib model. Run tests from `production` so the local `src` imports resolve.
+
+### Limitations
+
+The NumPy implementation handles numeric splits. The library examples cover pruning, weighting, categorical preprocessing and multiple outputs. Loan and churn labels are synthetic. The monitoring example uses heuristic batch alerts.
+
+## Interview preparation
+
+Open [Interview traps](INTERVIEW_TRAPS.md) for five questions with worked answers and follow-ups. Try this one first.
+
+> Can every possible first split have zero gain even though a perfect tree exists?
+
+Continue with the [module interview questions](theory/interview_questions.md).
+
+## References
+
+- [Decision-tree splitting, pruning and practical limitations](https://scikit-learn.org/stable/modules/tree.html)
+- [Interpreting held-out permutation scores](https://scikit-learn.org/stable/modules/permutation_importance.html)
+
+[Back to the repository](../../README.md) · [Back to quick start](#quick-start)

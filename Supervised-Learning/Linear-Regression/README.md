@@ -1,14 +1,26 @@
 # Linear Regression
 
-Linear Regression is a supervised machine learning algorithm used to predict a continuous numerical value by identifying the relationship between input features and a target variable.
+Predict an exam score from study hours, then compare a hand calculation with a fitted line.
 
-It models the relationship between independent variables and a dependent variable using a linear equation.
+[Quick start](#quick-start) · [Core idea](#core-idea) · [Learning path](#learning-path) · [Module structure](#module-structure) · [Examples and visualizations](#examples-and-visualizations) · [Production and testing](#production-and-testing) · [Interview preparation](#interview-preparation) · [References](#references)
 
----
+## Quick start
 
-## Example
+Use Python 3.12 in a virtual environment. Start at the repository root.
 
-Suppose we want to predict a student's exam score based on the number of hours they study.
+```bash
+cd Supervised-Learning/Linear-Regression
+python -m pip install -r production/requirements.txt matplotlib
+python examples/basic_example.py
+```
+
+Run the remaining commands from `Supervised-Learning/Linear-Regression`.
+
+## Core idea
+
+Linear regression fits a line or a hyperplane by minimizing the sum of squared differences between predicted and observed values.
+
+Consider this illustrative dataset. The runnable example below uses a separate, noiseless training set.
 
 | Study Hours | Exam Score |
 | :--- | :--- |
@@ -18,23 +30,7 @@ Suppose we want to predict a student's exam score based on the number of hours t
 | 4 | 55 |
 | 5 | 65 |
 
-Linear Regression learns the relationship between study hours and exam scores and uses it to predict scores for new students.
-
----
-
-## What You Will Learn
-
-This module provides three different implementations:
-
-- **From Scratch** ([`from-scratch/`](from-scratch/)): Understand and implement Linear Regression using Python and NumPy without using a ready-made regression estimator.
-- **Scikit-learn** ([`sklearn/`](sklearn/)): Build a regression model using Scikit-learn and learn the standard ML workflow.
-- **Production-Oriented** ([`production/`](production/)): Understand modular project architecture, preprocessing, training, evaluation, prediction, serialization, and automated testing.
-
----
-
-## Mathematical Foundation
-
-For a single input feature:
+With one feature, the fitted line takes this form.
 
 $$\hat{y} = b_0 + b_1 x$$
 
@@ -51,9 +47,17 @@ $$\hat{y} = b_0 + b_1 x_1 + b_2 x_2 + \cdots + b_n x_n$$
 
 The model learns coefficients that minimize the prediction error. See [theory/concepts.md](theory/concepts.md) for the full derivation, Gradient Descent equations, closed-form OLS solution, assumptions, and trade-offs.
 
----
+## Learning path
 
-## Learning Objectives
+Start with [theory](theory/concepts.md), then compare the [from-scratch implementation](from-scratch/README.md) with the [scikit-learn implementation](sklearn/README.md).
+
+This module provides three different implementations:
+
+- **From Scratch** ([`from-scratch/`](from-scratch/)): Understand and implement Linear Regression using Python and NumPy without using a ready-made regression estimator.
+- **Scikit-learn** ([`sklearn/`](sklearn/)): Build a regression model using Scikit-learn and learn the standard ML workflow.
+- **Production-Oriented** ([`production/`](production/)): Understand modular project architecture, preprocessing, training, evaluation, prediction, serialization, and automated testing.
+
+### Learning objectives
 
 - Understand the intuition behind regression.
 - Understand slope and intercept.
@@ -65,9 +69,7 @@ The model learns coefficients that minimize the prediction error. See [theory/co
 - Understand overfitting and underfitting.
 - Learn practical, modular model development.
 
----
-
-## Evaluation Metrics
+### Evaluation metrics
 
 The implementations demonstrate:
 
@@ -76,68 +78,32 @@ The implementations demonstrate:
 - **Root Mean Squared Error (RMSE)**
 - **R-squared ($R^2$)**
 
----
+## Module structure
 
-## Repository Structure
+| Location | What to explore |
+|---|---|
+| [theory/](theory/) | Mathematical and conceptual explanations |
+| [from-scratch/](from-scratch/) | Manual implementation using NumPy (Gradient Descent) |
+| [sklearn/](sklearn/) | Scikit-learn implementation |
+| [examples/](examples/) | Simple runnable examples |
+| [datasets/](datasets/) | Sample training, testing, and prediction data |
+| [outputs/](outputs/) | Reference predictions, evaluation metrics, and visualizations |
+| [production/](production/) | Modular ML project with tests and serialized artifacts |
 
-| Folder | Purpose |
-| :--- | :--- |
-| `theory/` | Mathematical and conceptual explanations |
-| `from-scratch/` | Manual implementation using NumPy (Gradient Descent) |
-| `sklearn/` | Scikit-learn implementation |
-| `production/` | Modular ML project with tests and serialized artifacts |
-| `datasets/` | Sample training, testing, and prediction data |
-| `outputs/` | Reference predictions, evaluation metrics, and visualizations |
-| `examples/` | Simple runnable examples |
-
----
-
-## Getting Started
-
-Clone the repository and navigate to this module:
+## Examples and visualizations
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd ML/Supervised-Learning/Linear-Regression
+python from-scratch/linear_regression.py
+python sklearn/linear_regression.py
+python examples/custom_prediction.py
+python outputs/visualizations/generate_plots.py
 ```
 
-Install the required dependencies:
+Read the intercept and slope from the fitted line. Compare the [training loss](outputs/visualizations/gradient_descent_loss.png) and [residuals](outputs/visualizations/residual_plot.png).
 
-```bash
-pip install numpy pandas matplotlib scikit-learn joblib pytest
-```
+![Best fit line](outputs/visualizations/best_fit_line.png)
 
-### Run Implementations
-
-- **From Scratch**:
-
-  ```bash
-  python from-scratch/linear_regression.py
-  ```
-
-- **Scikit-learn**:
-
-  ```bash
-  python sklearn/linear_regression.py
-  ```
-
-- **Production-Oriented**: Follow the instructions in [production/README.md](production/README.md).
-- **Examples**:
-
-  ```bash
-  python examples/basic_example.py
-  python examples/custom_prediction.py
-  ```
-
-- **Generate Visualizations**:
-
-  ```bash
-  python outputs/visualizations/generate_plots.py
-  ```
-
----
-
-## Expected Output (Reference)
+### Expected output
 
 On the provided synthetic dataset (`exam_score = 20 + 10 * study_hours`), the test set (`study_hours` = 8, 9) yields:
 
@@ -159,9 +125,7 @@ And metrics:
 
 > **Note**: These are reference values for a deliberately noiseless synthetic dataset, not a claim about real-world performance.
 
----
-
-## Common Errors and Solutions
+### Troubleshooting
 
 1. **`ValueError: Expected 2D array, got 1D array instead`** (Scikit-learn):
    - **Cause**: Passing `train_data["study_hours"]` (a 1D Series) instead of `train_data[["study_hours"]]` (a 2D DataFrame).
@@ -173,9 +137,32 @@ And metrics:
    - **Cause**: Passing columns in a different order or with different names at prediction time.
    - **Fix**: Enforce column validation and ordering in a shared preprocessing module (as shown in `production/src/preprocessing.py`).
 
----
+## Production and testing
 
-## Who Should Use This?
+Follow the [production guide](production/README.md) for configuration and input requirements. Train the model before evaluation and prediction.
+
+```bash
+cd production
+python -m src.train
+python -m src.evaluate
+python -m src.predict
+python -m pytest -q
+cd ..
+```
+
+## Interview preparation
+
+Open [Interview traps](INTERVIEW_TRAPS.md) for five questions with worked answers and follow-ups. Try this one first.
+
+> Can two different coefficient vectors fit every training row equally well?
+
+## References
+
+- [Scikit-learn LinearRegression Documentation](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html)
+- [An Introduction to Statistical Learning (ISLR) — Chapter 3: Linear Regression](https://www.statlearning.com/)
+- [Andrew Ng — Machine Learning Specialization (Gradient Descent & Linear Regression)](https://www.coursera.org/specializations/machine-learning-introduction)
+
+### Intended audience
 
 - Students learning Machine Learning.
 - Beginners implementing ML algorithms.
@@ -183,10 +170,4 @@ And metrics:
 - Aspiring Machine Learning Engineers.
 - Anyone interested in understanding how ML models work internally.
 
----
-
-## Further Learning Resources
-
-- [Scikit-learn LinearRegression Documentation](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html)
-- [An Introduction to Statistical Learning (ISLR) — Chapter 3: Linear Regression](https://www.statlearning.com/)
-- [Andrew Ng — Machine Learning Specialization (Gradient Descent & Linear Regression)](https://www.coursera.org/specializations/machine-learning-introduction)
+[Back to the repository](../../README.md) · [Back to quick start](#quick-start)

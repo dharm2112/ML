@@ -1,24 +1,32 @@
 # Elastic Net Regression (L1 + L2 Regularization)
 
-Elastic Net combines **Ridge (L2)** and **Lasso (L1)** regularization into a single objective function:
+Combine L1 and L2 regularization to study feature selection and correlated predictors in house price data.
 
-$$J(\beta) = \text{MSE} + \lambda \left[ \rho \sum_{j=1}^{p} |\beta_j| + \frac{1 - \rho}{2} \sum_{j=1}^{p} \beta_j^2 \right]$$
+[Quick start](#quick-start) · [Core idea](#core-idea) · [Learning path](#learning-path) · [Module structure](#module-structure) · [Examples and visualizations](#examples-and-visualizations) · [Production and testing](#production-and-testing) · [Interview preparation](#interview-preparation) · [References](#references)
 
-In Scikit-learn:
-- `alpha` controls total regularization strength ($\lambda$).
-- `l1_ratio` controls the L1/L2 mixture ($\rho \in [0, 1]$).
+## Quick start
 
----
+Use Python 3.12 in a virtual environment. Start at the repository root.
 
-## Why Elastic Net?
+```bash
+cd Supervised-Learning/Elastic-Net
+python -m pip install -r production/requirements.txt matplotlib
+python examples/basic_example.py
+```
 
-- **Ridge alone** shrinks coefficients smoothly, but generally does not eliminate irrelevant features.
-- **Lasso alone** can zero out irrelevant features, but when features are strongly correlated, it may arbitrarily pick one and discard the others.
-- **Elastic Net** gets the best of both worlds: it performs **automatic feature selection** (L1) while **handling correlated feature groups** smoothly (L2).
+Run the remaining commands from `Supervised-Learning/Elastic-Net`.
 
----
+## Core idea
 
-## What You Will Learn
+Elastic Net uses L1 to encourage zero coefficients and L2 to stabilize the weights of correlated features. With standardized predictors and an unpenalized intercept, the objective is
+
+$$J(\beta) = \frac{1}{2}\text{MSE} + \alpha \left[ \rho \sum_{j=1}^{p} |\beta_j| + \frac{1 - \rho}{2} \sum_{j=1}^{p} \beta_j^2 \right]$$
+
+In scikit-learn, `alpha` sets the overall penalty and `l1_ratio` sets the mixture $\rho$. A ratio of 1 gives Lasso. At 0 only the squared penalty remains. Search both settings together because changing the mixture can also change the best overall strength.
+
+## Learning path
+
+Start with [theory](theory/concepts.md), then compare the [from-scratch implementation](from-scratch/README.md) with the [scikit-learn implementation](sklearn/README.md).
 
 This module provides three complementary implementations—plus the full **House Price Prediction Regularization Comparison** (Linear vs. Ridge vs. Lasso vs. Elastic Net):
 
@@ -26,61 +34,53 @@ This module provides three complementary implementations—plus the full **House
 - **Scikit-learn** ([`sklearn/`](sklearn/)): Tune both `alpha` and `l1_ratio` using `GridSearchCV` + `Pipeline` and compare Linear, Ridge, Lasso, and Elastic Net side-by-side.
 - **Production-Oriented** ([`production/`](production/)): Modular `Pipeline` (`StandardScaler` -> `ElasticNet`), centralized config, input validation, `GridSearchCV` tuning, artifact serialization, and `pytest` test suite.
 
----
+## Module structure
 
-## Repository Structure
+| Location | What to explore |
+|---|---|
+| [theory/](theory/) | Elastic Net math, Ridge vs. Lasso vs. Elastic Net comparison, revision sheet, and quiz |
+| [from-scratch/](from-scratch/) | NumPy Coordinate Descent implementation (L1 + L2) |
+| [sklearn/](sklearn/) | Scikit-learn Elastic Net, `l1_ratio` sweep, and `GridSearchCV` pipeline |
+| [examples/](examples/) | Minimal runnable beginner scripts & 4-model comparison |
+| [datasets/](datasets/) | House Price Prediction train, test, and sample inference CSVs |
+| [outputs/](outputs/) | Evaluation metrics, predictions, and comparison visualizations |
+| [production/](production/) | Modular ML `Pipeline` project with `pytest` tests and serialized bundle |
 
-| Folder | Purpose |
-| :--- | :--- |
-| `theory/` | Elastic Net math, Ridge vs. Lasso vs. Elastic Net comparison, revision sheet, and quiz |
-| `from-scratch/` | NumPy Coordinate Descent implementation (L1 + L2) |
-| `sklearn/` | Scikit-learn Elastic Net, `l1_ratio` sweep, and `GridSearchCV` pipeline |
-| `production/` | Modular ML `Pipeline` project with `pytest` tests and serialized bundle |
-| `datasets/` | House Price Prediction train, test, and sample inference CSVs |
-| `outputs/` | Evaluation metrics, predictions, and comparison visualizations |
-| `examples/` | Minimal runnable beginner scripts & 4-model comparison |
-
----
-
-## Getting Started
-
-Navigate to this module:
+## Examples and visualizations
 
 ```bash
-cd Supervised-Learning/Elastic-Net
+python from-scratch/elastic_net.py
+python sklearn/elastic_net.py
+python examples/model_comparison.py
+python outputs/visualizations/generate_plots.py
 ```
 
-Install dependencies:
+Trace a coefficient as the penalty changes, then compare [four regression models](outputs/visualizations/regularization_comparison.png) on the same data.
+
+![Elastic net coefficient path](outputs/visualizations/elastic_net_coefficient_path.png)
+
+## Production and testing
+
+Follow the [production guide](production/README.md) for configuration and input requirements. Train the model before evaluation and prediction.
 
 ```bash
-pip install numpy pandas matplotlib scikit-learn joblib pytest
+cd production
+python -m src.train
+python -m src.evaluate
+python -m src.predict
+python -m pytest -q
+cd ..
 ```
 
-### Run Implementations
+## Interview preparation
 
-- **From Scratch**:
+Open [Interview traps](INTERVIEW_TRAPS.md) for five questions with worked answers and follow-ups. Try this one first.
 
-  ```bash
-  python from-scratch/elastic_net.py
-  ```
+> Does a mixing ratio of .5 make the two penalty costs equal?
 
-- **Scikit-learn (GridSearchCV & Model Comparison)**:
+## References
 
-  ```bash
-  python sklearn/elastic_net.py
-  ```
+- [ElasticNet objective, mixing and solver behavior](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.ElasticNet.html)
+- [Ridge loss normalization](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html)
 
-- **Examples**:
-
-  ```bash
-  python examples/basic_example.py
-  python examples/model_comparison.py
-  ```
-
-- **Production Pipeline & Tests**: Follow [production/README.md](production/README.md).
-
-- **Generate Visualizations**:
-
-  ```bash
-  python outputs/visualizations/generate_plots.py
-  ```
+[Back to the repository](../../README.md) · [Back to quick start](#quick-start)

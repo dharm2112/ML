@@ -1,12 +1,34 @@
 # Support Vector Machines (SVM)
 
+Find the separating margin between two classes, then explore nonlinear kernels and support vector regression.
+
+[Quick start](#quick-start) · [Core idea](#core-idea) · [Learning path](#learning-path) · [Module structure](#module-structure) · [Examples and visualizations](#examples-and-visualizations) · [Production and testing](#production-and-testing) · [Interview preparation](#interview-preparation) · [References](#references)
+
+## Quick start
+
+Use Python 3.12 in a virtual environment. Start at the repository root.
+
+```bash
+cd Supervised-Learning/SVM
+python -m pip install -r production/requirements.txt
+python examples/geometry.py
+```
+
+Run the remaining commands from `Supervised-Learning/SVM`.
+
+## Core idea
+
 A support vector machine chooses a separating surface by balancing margin width against violations. Start with the points at −1 and +1, derive the separating line, then train the same idea on flowers, diagnostic measurements and house prices.
 
 ![NumPy margin candidates and SVC support vectors](outputs/visualizations/margin.png)
 
 The dashed lines mark scores −1 and +1. The black rings show which points constrain the fit or lie near its margins. Compare the two panels before reading [the derivation](theory/worked_examples.md).
 
-## Learning roadmap
+For a linear model, divide a decision score by the norm of its weight vector to obtain signed distance in the scaled feature space.
+
+## Learning path
+
+Start with [theory](theory/concepts.md), then compare the [from-scratch implementation](from-scratch/README.md) with the [scikit-learn implementation](sklearn/README.md).
 
 Each lesson ends with homework. The links pair each topic with code, calculations or figures. The seven repository folders group lessons by purpose.
 
@@ -34,32 +56,64 @@ Each lesson ends with homework. The links pair each topic with code, calculation
 | [20. Production](theory/concepts.md#20-production) | [README.md](production/README.md) |
 | [21. Interview preparation](theory/concepts.md#21-interview-preparation) | [interview_questions.md](theory/interview_questions.md) |
 
-## Getting started
+## Module structure
 
-Run from `Supervised-Learning/SVM` with Python 3.12. Training creates the local artifact used by evaluation, prediction and the final chart.
+| Location | What to explore |
+|---|---|
+| [theory/](theory/) | Concepts, mathematical derivations and exercises |
+| [from-scratch/](from-scratch/) | NumPy implementation and worked calculations |
+| [sklearn/](sklearn/) | Library estimators and parameter examples |
+| [examples/](examples/) | Runnable experiments and projects |
+| [datasets/](datasets/) | Data sources, features and targets |
+| [outputs/](outputs/) | Saved results and figures |
+| [production/](production/) | Training, evaluation, inference and tests |
+
+## Examples and visualizations
 
 ```bash
-python -m pip install -r production/requirements.txt
 python from-scratch/linear_svm.py
-python examples/geometry.py
 python sklearn/svm_demo.py
 python examples/projects.py
 python examples/advanced.py
+```
+
+![Effect of C and gamma](outputs/visualizations/c_gamma.png)
+
+Read across to vary the kernel radius and down to change the cost of violations. Use cross-validation to select parameters.
+
+See the [output guide](outputs/README.md) for saved results and figures.
+
+## Production and testing
+
+Follow the [production guide](production/README.md) for configuration and input requirements. Train the model before evaluation and prediction.
+
+```bash
 cd production
 python -m src.train
 python -m src.evaluate
 python -m src.predict
 python -m pytest -q
 cd ..
+```
+
+The [three projects](datasets/README.md) use local or bundled data, including the Elastic Net housing CSVs. Generate the evaluation chart after training the model.
+
+```bash
 python outputs/visualizations/generate_plots.py
 ```
 
-The [three projects](datasets/README.md) run offline after installation from a checkout containing the existing Elastic Net housing CSVs. Read the [output guide](outputs/README.md) for saved results. The [production example](production/README.md) covers local inference, calibration and monitoring. Deployment is an introductory design exercise.
+The [production example](production/README.md) covers calibration, monitoring and local inference.
 
-![Effect of C and gamma](outputs/visualizations/c_gamma.png)
+## Interview preparation
 
-Read across to vary the kernel radius and down to change the cost of violations. These fitted examples illustrate geometry. Use cross-validation to select parameters.
+Open [Interview traps](INTERVIEW_TRAPS.md) for five questions with worked answers and follow-ups. Try this one first.
 
-## Technical references
+> Is a decision score of 2 a distance of two units?
+
+Continue with the [module interview questions](theory/interview_questions.md).
+
+## References
 
 The [scikit-learn SVM guide](https://scikit-learn.org/stable/modules/svm.html) covers mathematical formulations and multiclass behavior. Consult the [SVC reference](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html), [SVR reference](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVR.html) and [SVM examples](https://scikit-learn.org/stable/auto_examples/svm/index.html) alongside the local exercises. The saved run used scikit-learn 1.4.2.
+
+[Back to the repository](../../README.md) · [Back to quick start](#quick-start)

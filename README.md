@@ -9,6 +9,8 @@ Machine Learning Algorithms: From Scratch, Scikit-learn & Production Implementat
 
 This repository is a hands-on machine learning workspace and engineering portfolio. Completed modules combine **mathematical theory**, **NumPy implementations**, **scikit-learn workflows**, **visualizations**, and **modular pipelines** verified with automated `pytest` tests.
 
+**[Start with the Supervised Learning guide](Supervised-Learning/README.md)** to explore all 13 models in the recommended order, with links to each model’s README and interview questions.
+
 ---
 
 ## Table of Contents

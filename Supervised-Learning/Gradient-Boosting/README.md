@@ -1,24 +1,32 @@
 # Gradient Boosting
 
+Build a sequence of small trees and watch each one correct the predictions of the preceding ensemble.
+
+[Quick start](#quick-start) · [Core idea](#core-idea) · [Learning path](#learning-path) · [Module structure](#module-structure) · [Examples and visualizations](#examples-and-visualizations) · [Production and testing](#production-and-testing) · [Interview preparation](#interview-preparation) · [References](#references)
+
+## Quick start
+
+Use Python 3.12 in a virtual environment. Start at the repository root.
+
+```bash
+cd Supervised-Learning/Gradient-Boosting
+python -m pip install -r requirements.txt
+python 01_Introduction/stages.py
+```
+
+Run the remaining commands from `Supervised-Learning/Gradient-Boosting`.
+
+Check that the three mean squared errors are approximately 0.170, 0.070 and 0.035. Then [work through the voting exercise](02_Ensemble_Learning/lesson.md). Prior reading includes [Decision Trees](../Decision-Tree/README.md), [Random Forest](../Random-Forest/README.md) and [Naive Bayes](../Naive-Bayes/README.md).
+
+## Core idea
+
 **Start with [Lesson 1](01_Introduction/lesson.md).** Imagine four houses selling for 2, 4, 8 and 10 units. The first estimate is 6 for every house. A tree sees errors of −4, −2, 2 and 4. A split in the middle gives corrections of −3 and 3. Taking half a step produces estimates of 4.5 and 7.5. The next tree receives a different problem.
 
 ![Three rounds of independent fits and sequential corrections](outputs/stages.png)
 
 Read across each row. The top averages independent bootstrap fits. The middle shows the changing target of each new tree. The bottom is the updated ensemble.
 
-## Run the first lesson
-
-From the repository root in PowerShell, use an environment with Python 3.12.
-
-```powershell
-Set-Location Supervised-Learning/Gradient-Boosting
-python -m pip install -r requirements.txt
-python 01_Introduction/stages.py
-```
-
-Check that the three mean squared errors are approximately 0.170, 0.070 and 0.035. Then [work through the voting exercise](02_Ensemble_Learning/lesson.md). Prior reading includes [Decision Trees](../Decision-Tree/README.md), [Random Forest](../Random-Forest/README.md) and [Naive Bayes](../Naive-Bayes/README.md).
-
-## The 22 lessons
+## Learning path
 
 Each numbered folder has one lesson and an assignment. Related lessons share experiments so you can follow the same data through several steps.
 
@@ -47,7 +55,17 @@ Each numbered folder has one lesson and an assignment. Related lessons share exp
 | 21 | [Production](21_Production/lesson.md) | Train, reload, serve and monitor the churn pipeline |
 | 22 | [Interview practice](22_Interview_Questions/lesson.md) | 100 answered questions across five categories |
 
-## Run the remaining experiments
+## Module structure
+
+| Location | What to explore |
+|---|---|
+| [Lessons 01–06](01_Introduction/) | Ensembles, loss functions and gradients |
+| [Lessons 07–13](07_Gradient_Boosting_Regression/) | Regression, classification, regularization and tuning |
+| [Lessons 14–19](14_From_Scratch/) | NumPy, classic and histogram boosting, evaluation and optimization |
+| [Lessons 20–22](20_Projects/) | Applied projects, the churn service and interview practice |
+| [outputs/](outputs/) | Generated figures and evaluation reports |
+
+## Examples and visualizations
 
 Run these from the Gradient-Boosting directory. All datasets are local or bundled with scikit-learn. The scripts regenerate the [figures and metrics](outputs/) and the projects script trains the local churn model.
 
@@ -60,12 +78,11 @@ python 15_Scikit_Learn/classic.py
 python 16_Histogram_Gradient_Boosting/benchmark.py
 python 17_Model_Evaluation/evaluation.py
 python 20_Projects/projects.py
-python -m pytest -q
 ```
 
 The [scratch implementation](14_From_Scratch/boost.py) uses scikit-learn only for the base decision tree. It implements squared, absolute, quantile and binary log-loss boosting. The [classic example](15_Scikit_Learn/classic.py) covers multiclass Iris. The [Wine comparison](17_Model_Evaluation/evaluation.py) includes logistic regression, a tree, a forest and calibrated and uncalibrated boosting.
 
-## Results to investigate
+### Results to investigate
 
 | Experiment | Observation | Question for review |
 |---|---|---|
@@ -77,7 +94,29 @@ The [scratch implementation](14_From_Scratch/boost.py) uses scikit-learn only fo
 
 These snapshots used Python 3.12.10 and scikit-learn 1.4.2. Dependencies in [requirements.txt](requirements.txt) are minimum versions. Runtime and scores can vary. Housing is educational data. Fraud and churn use synthetic fixtures. The [HTTP service](21_Production/lesson.md) is a local exercise. Retrain its ignored joblib bundle before starting the service on a fresh checkout.
 
-## Boosting algorithms and references
+## Production and testing
+
+The [churn service guide](21_Production/lesson.md) covers local HTTP prediction, validation and monitoring. Run the tests from the module directory. The service commands run inside `21_Production`.
+
+```bash
+python -m pytest -q
+cd 21_Production
+python -m churn.train
+python -m churn.predict
+cd ..
+```
+
+## Interview preparation
+
+Open [Interview traps](INTERVIEW_TRAPS.md) for five questions with worked answers and follow-ups. Try this one first.
+
+> Can the tree fit one target but output a different value in its leaf?
+
+Continue with the [module interview questions](22_Interview_Questions/lesson.md).
+
+## References
+
+### Boosting algorithms and references
 
 Study **Gradient Boosting → AdaBoost → XGBoost → LightGBM → CatBoost** in that order. This module implements classic and histogram gradient boosting. The other families below are references for further study. Some entries describe training options or task-specific objectives within a library.
 
@@ -97,7 +136,7 @@ Study **Gradient Boosting → AdaBoost → XGBoost → LightGBM → CatBoost** i
 | [NGBoost](https://proceedings.mlr.press/v119/duan20a.html) | Use natural gradients to estimate distribution parameters | Predict uncertainty as well as a central value |
 | [Explainable Boosting Machine](https://interpret.ml/docs/ebm.html) | Cycle through additive feature functions and selected interactions | Inspect learned feature shapes |
 
-### Research and API reading
+#### Research and API reading
 
 1. [Friedman, Greedy Function Approximation. A Gradient Boosting Machine (2001)](https://doi.org/10.1214/aos/1013203451) for functional descent and loss-specific updates.
 2. [Scikit-learn ensemble learning guide](https://scikit-learn.org/stable/modules/ensemble.html) for comparisons with forests, voting and stacking.
@@ -106,4 +145,4 @@ Study **Gradient Boosting → AdaBoost → XGBoost → LightGBM → CatBoost** i
 5. [Regularization example](https://scikit-learn.org/stable/auto_examples/ensemble/plot_gradient_boosting_regularization.html) for shrinkage and subsampling.
 6. [Histogram classifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingClassifier.html) and [histogram regressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html) for categorical, missing-value and constraint handling.
 
-[Back to the ML repository](../../README.md)
+[Back to the repository](../../README.md) · [Back to quick start](#quick-start)
