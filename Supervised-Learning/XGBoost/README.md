@@ -12,72 +12,73 @@ The examples use Python 3.12 and XGBoost 3.4.1. Run from the repository root in 
 Set-Location Supervised-Learning/XGBoost
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python 01_Introduction/compare.py
-python 20_From_Scratch/newton.py
+python -m pip install -r production/requirements.txt
+python examples/compare.py
+python from-scratch/newton.py
 ```
 
 If activation is unavailable, replace `python` with `.\.venv\Scripts\python.exe` after creating the environment. The datasets are included or bundled with scikit-learn. A GPU is optional.
 
-**First checkpoint** — The four-row example should print gains 6, 12 and 6, then updated predictions [5, 5, 7, 7]. Read [the derivation](07_Leaf_Weights_and_Split_Gain/lesson.md) beside [the implementation](20_From_Scratch/newton.py). Only NumPy and Python’s standard library are used to construct these trees.
+**First checkpoint** — The four-row example should print gains 6, 12 and 6, then updated predictions [5, 5, 7, 7]. Read [the derivation](theory/07_Leaf_Weights_and_Split_Gain/README.md) beside [the implementation](from-scratch/newton.py). Only NumPy and Python’s standard library are used to construct these trees.
 
 ## Core idea
 
-Start with [one dataset and three models](01_Introduction/lesson.md). Then build a tree by hand, check your arithmetic with NumPy and trace a deployed prediction back to its individual contributions. This module follows [Gradient Boosting](../Gradient-Boosting/README.md).
+Start with [one dataset and three models](theory/01_Introduction/README.md). Then build a tree by hand, check your arithmetic with NumPy and trace a deployed prediction back to its individual contributions. This module follows [Gradient Boosting](../Gradient-Boosting/README.md).
 
-![One, five and thirty trees on the same held-out examples](outputs/stages.png)
+![One, five and thirty trees on the same held-out examples](outputs/visualizations/stages.png)
 
 ## Learning path
 
 | # | Lesson | Exercise |
 |---:|---|---|
-| 1 | [Introduction](01_Introduction/lesson.md) | Inspect three ensembles on one held-out curve |
-| 2 | [Gradient boosting revision](02_Gradient_Boosting_Revision/lesson.md) | Calculate the first residual update |
-| 3 | [Mathematical foundation](03_Mathematical_Foundation/lesson.md) | Derive the second-order objective |
-| 4 | [Tree structure](04_Tree_Structure/lesson.md) | Route an observation using a real tree dump |
-| 5 | [Regularization](05_Regularization/lesson.md) | Cost a tree with L1, L2 and gamma |
-| 6 | [Gradients and Hessians](06_Gradient_and_Hessian/lesson.md) | Check regression, binary and multiclass derivatives |
-| 7 | [Leaf weights and split gain](07_Leaf_Weights_and_Split_Gain/lesson.md) | Calculate all three candidate gains by hand |
-| 8 | [Tree construction](08_Tree_Construction/lesson.md) | Compare exact, approximate and histogram search |
-| 9 | [Sparse data and missing values](09_Sparsity_Aware_and_Missing_Values/lesson.md) | Learn default branches and contrast imputation |
-| 10 | [Quantile sketches and histograms](10_Quantile_Sketch_and_Histogram/lesson.md) | Build weighted bins and subtract histograms |
-| 11 | [Regression](11_XGBoost_Regression/lesson.md) | Compare five loss functions |
-| 12 | [Classification](12_XGBoost_Classification/lesson.md) | Convert scores to probabilities and compare multiclass strategies |
-| 13 | [Hyperparameters](13_Hyperparameters/lesson.md) | Use the 32-parameter guide |
-| 14 | [Booster types](14_Booster_Types/lesson.md) | Compare trees, DART dropout and the legacy linear booster |
-| 15 | [Sampling and feature selection](15_Sampling_and_Feature_Selection/lesson.md) | Read validation curves and test split constraints |
-| 16 | [Categorical features](16_Categorical_Features/lesson.md) | Compare native categories and one-hot encoding |
-| 17 | [Evaluation and interpretation](17_Model_Evaluation/lesson.md) | Trace one customer prediction with TreeSHAP |
-| 18 | [Advanced objectives](18_Advanced_Concepts/lesson.md) | Fit constraints, multiple targets, rankings and censored outcomes |
-| 19 | [Performance](19_Performance_Optimization/lesson.md) | Benchmark CPU and CUDA with explicit timing boundaries |
-| 20 | [From scratch](20_From_Scratch/lesson.md) | Implement regression and binary Newton trees in NumPy |
-| 21 | [Scikit-learn interface](21_Scikit_Learn_API/lesson.md) | Tune, inspect and stop estimators |
-| 22 | [Native API](22_Native_API/lesson.md) | Match the wrapper, slice a booster and continue a checkpoint |
-| 23 | [Applied projects](23_Projects/lesson.md) | Run housing, fraud, churn and product ranking |
-| 24 | [Production workflow](24_Production/README.md) | Train, validate, log, reload and serve churn predictions |
-| 25 | [Interview preparation](25_Interview_Questions/lesson.md) | Practice 120 questions with answers |
+| 1 | [Introduction](theory/01_Introduction/README.md) | Inspect three ensembles on one held-out curve |
+| 2 | [Gradient boosting revision](theory/02_Gradient_Boosting_Revision/README.md) | Calculate the first residual update |
+| 3 | [Mathematical foundation](theory/03_Mathematical_Foundation/README.md) | Derive the second-order objective |
+| 4 | [Tree structure](theory/04_Tree_Structure/README.md) | Route an observation using a real tree dump |
+| 5 | [Regularization](theory/05_Regularization/README.md) | Cost a tree with L1, L2 and gamma |
+| 6 | [Gradients and Hessians](theory/06_Gradient_and_Hessian/README.md) | Check regression, binary and multiclass derivatives |
+| 7 | [Leaf weights and split gain](theory/07_Leaf_Weights_and_Split_Gain/README.md) | Calculate all three candidate gains by hand |
+| 8 | [Tree construction](theory/08_Tree_Construction/README.md) | Compare exact, approximate and histogram search |
+| 9 | [Sparse data and missing values](theory/09_Sparsity_Aware_and_Missing_Values/README.md) | Learn default branches and contrast imputation |
+| 10 | [Quantile sketches and histograms](theory/10_Quantile_Sketch_and_Histogram/README.md) | Build weighted bins and subtract histograms |
+| 11 | [Regression](theory/11_XGBoost_Regression/README.md) | Compare five loss functions |
+| 12 | [Classification](theory/12_XGBoost_Classification/README.md) | Convert scores to probabilities and compare multiclass strategies |
+| 13 | [Hyperparameters](theory/13_Hyperparameters/README.md) | Use the 32-parameter guide |
+| 14 | [Booster types](theory/14_Booster_Types/README.md) | Compare trees, DART dropout and the legacy linear booster |
+| 15 | [Sampling and feature selection](theory/15_Sampling_and_Feature_Selection/README.md) | Read validation curves and test split constraints |
+| 16 | [Categorical features](theory/16_Categorical_Features/README.md) | Compare native categories and one-hot encoding |
+| 17 | [Evaluation and interpretation](theory/17_Model_Evaluation/README.md) | Trace one customer prediction with TreeSHAP |
+| 18 | [Advanced objectives](theory/18_Advanced_Concepts/README.md) | Fit constraints, multiple targets, rankings and censored outcomes |
+| 19 | [Performance](theory/19_Performance_Optimization/README.md) | Benchmark CPU and CUDA with explicit timing boundaries |
+| 20 | [From scratch](theory/20_From_Scratch/README.md) | Implement regression and binary Newton trees in NumPy |
+| 21 | [Scikit-learn interface](theory/21_Scikit_Learn_API/README.md) | Tune, inspect and stop estimators |
+| 22 | [Native API](theory/22_Native_API/README.md) | Match the wrapper, slice a booster and continue a checkpoint |
+| 23 | [Applied projects](theory/23_Projects/README.md) | Run housing, fraud, churn and product ranking |
+| 24 | [Production workflow](production/README.md) | Train, validate, log, reload and serve churn predictions |
+| 25 | [Interview preparation](theory/interview.md) | Practice 120 questions with answers |
 
 ## Module structure
 
 | Location | What to explore |
 |---|---|
-| [Lessons 01–07](01_Introduction/) | Model comparisons, derivatives and split gain |
-| [Lessons 08–13](08_Tree_Construction/) | Tree construction, missing values, objectives and parameters |
-| [Lessons 14–19](14_Booster_Types/) | Boosters, sampling, categories, interpretation and performance |
-| [Lessons 20–22](20_From_Scratch/) | NumPy trees, scikit-learn and native APIs |
-| [Lessons 23–25](23_Projects/) | Applied projects, FastAPI and interview practice |
-| [outputs/](outputs/) | Generated figures and evaluation reports |
+| [theory/](theory/README.md) | Numbered lessons, derivations and the 120-question interview bank |
+| [from-scratch/](from-scratch/README.md) | NumPy implementation of regression and binary Newton trees |
+| [sklearn/](sklearn/README.md) | Compare the estimator interface with native XGBoost, slicing and checkpoints |
+| [examples/](examples/README.md) | Experiments, four projects, TreeSHAP and hardware benchmarks |
+| [datasets/](datasets/README.md) | Housing, fraud and churn splits, data sources and target definitions |
+| [outputs/](outputs/README.md) | Saved metrics, batch predictions and visualizations |
+| [production/](production/README.md) | Churn pipeline, FastAPI, versioned models, monitoring and tests |
 
 ## Examples and visualizations
 
 From the activated XGBoost directory run
 
 ```powershell
-python 10_Quantile_Sketch_and_Histogram/splits.py
-python 15_Sampling_and_Feature_Selection/experiments.py
-python 18_Advanced_Concepts/advanced.py
-python 19_Performance_Optimization/benchmark.py
-python 22_Native_API/apis.py
+python examples/splits.py
+python examples/experiments.py
+python examples/advanced.py
+python examples/benchmark.py
+python sklearn/apis.py
 ```
 
 Add `--cuda` to the benchmark command to include GPU training. The CPU-only command replaces [the benchmark snapshot](outputs/benchmark.json) with CPU measurements. The Wine comparison deliberately exercises deprecated gblinear. The DART example uses dropout options on gbtree for the tested release.
@@ -87,30 +88,30 @@ Add `--cuda` to the benchmark command to include GPU training. The CPU-only comm
 | Project | Measured result | What to inspect |
 |---|---|---|
 | Housing | MAE fell from 6.48 to 4.49 lakh | [Grid search and worst error](outputs/projects.json) |
-| Fraud | Both thresholds caught 2/3 positives. The selected threshold raised two false alarms versus one | [Training precision and recall](outputs/fraud.png) |
+| Fraud | Both thresholds caught 2/3 positives. The selected threshold raised two false alarms versus one | [Training precision and recall](outputs/visualizations/fraud.png) |
 | Churn | Tuned log loss .511 versus native baseline .505 | [Model contributions](outputs/importance.json) and [batch output](outputs/batch.csv) |
-| Ranking | rank:ndcg scored .883 NDCG@3 across 20 unseen queries | [Group construction and evaluation](23_Projects/projects.py) |
+| Ranking | rank:ndcg scored .883 NDCG@3 across 20 unseen queries | [Group construction and evaluation](examples/projects.py) |
 
 Housing uses educational prices. Fraud and churn use synthetic fixtures. Product queries are generated with a fixed seed. Iris, Wine and Diabetes provide real-data exercises. These results illustrate how to evaluate a model. They do not establish suitability for real customer decisions. The API is local and the tuned churn candidate would require independent validation before release.
 
-![Churn model SHAP summary, dependence and individual prediction](outputs/shap.png)
+![Churn model SHAP summary, dependence and individual prediction](outputs/visualizations/shap.png)
 
 ## Production and testing
 
-A [versioned example bundle](24_Production/models/churn-xgb-v1/manifest.json) is included. Retraining the same version replaces its files. The following commands work from the activated XGBoost directory.
+A [versioned example bundle](production/models/churn-xgb-v1/manifest.json) is included. Retraining the same version replaces its files. The following commands work from the activated XGBoost directory.
 
 ```powershell
-Push-Location 24_Production
+Push-Location production
 python -m src.train
 python -m src.evaluate
 python -m src.predict
-Pop-Location
-python 23_Projects/projects.py
-python 17_Model_Evaluation/explain.py
 python -m pytest -q
+Pop-Location
+python examples/projects.py
+python examples/explain.py
 ```
 
-[Launch the FastAPI service](24_Production/README.md) for local scoring. That guide includes a PowerShell request, schema, monitoring and rollback instructions. The test suite checks the scratch math, native and wrapper parity, model integrity, batch inference and HTTP validation.
+[Launch the FastAPI service](production/README.md) for local scoring. That guide includes a PowerShell request, schema, monitoring and rollback instructions. The test suite checks the scratch math, native and wrapper parity, model integrity, batch inference and HTTP validation.
 
 ## Interview preparation
 
@@ -118,7 +119,7 @@ Open [Interview traps](INTERVIEW_TRAPS.md) for five questions with worked answer
 
 > Why can a four-row dataset fail to split despite perfect separation?
 
-Continue with the [module interview questions](25_Interview_Questions/lesson.md).
+Continue with the [module interview questions](theory/interview.md).
 
 ## References
 

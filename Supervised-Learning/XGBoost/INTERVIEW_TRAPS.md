@@ -1,6 +1,6 @@
 # XGBoost · Tricky interview questions
 
-[Module guide](README.md) · [Practice with the local example](20_From_Scratch/newton.py)
+[Module guide](README.md) · [Practice with the local example](from-scratch/newton.py)
 
 Try answering each question aloud before reading the explanation. Use the follow-up to check which assumptions matter.
 
@@ -26,7 +26,7 @@ The paper writes a one-half factor in the quadratic improvement. With child grad
 
 A wrapper can automatically use the best iteration while a native booster retains additional patience rounds. Best iteration 21 means the first 22 rounds. Compare native predictions using `iteration_range=(0,22)` with the same inputs and link.
 
-**Follow-up** How can you package only those rounds? Slice the tree booster before saving and check reload parity in [the API demo](22_Native_API/apis.py).
+**Follow-up** How can you package only those rounds? Slice the tree booster before saving and check reload parity in [the API demo](sklearn/apis.py).
 
 ## 5. Why can converting a dense table to a sparse matrix change a prediction?
 

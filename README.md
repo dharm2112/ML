@@ -116,11 +116,11 @@ ML/
 
 ## What Will You Find Inside Each Topic?
 
-[Gradient Boosting](Supervised-Learning/Gradient-Boosting/README.md) and [XGBoost](Supervised-Learning/XGBoost/README.md) use numbered lesson folders. Most other completed modules follow this seven-part layout.
+Most completed modules follow the seven-part layout below. [XGBoost](Supervised-Learning/XGBoost/README.md) and [Naive Bayes](Supervised-Learning/Naive-Bayes/README.md) keep their numbered lessons inside `theory/`. [Gradient Boosting](Supervised-Learning/Gradient-Boosting/README.md) uses numbered folders at the module root.
 
 | Subfolder | Contents |
 | :--- | :--- |
-| `theory/` | `concepts.md` with intuition, mathematical formulas, geometric explanations, pitfalls, revision sheets, and interview Q&A |
+| `theory/` | Concept guides or numbered lessons with intuition, mathematical derivations, exercises and interview questions |
 | `from-scratch/` | Pure NumPy implementations (Gradient Descent, Normal Equation, Coordinate Descent) + module `README.md` |
 | `sklearn/` | Scikit-learn implementations using `Pipeline`, `StandardScaler`, and `GridSearchCV` |
 | `examples/` | Minimal, focused scripts (basic usage, degree comparison, feature selection, model comparison) |

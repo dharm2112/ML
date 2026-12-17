@@ -1,2 +1,0 @@
--r 24_Production/requirements.txt
-matplotlib==3.10.7
