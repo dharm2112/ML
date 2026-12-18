@@ -18,7 +18,8 @@ Start with **Linear Regression** and follow the table from top to bottom. Each m
 | 10 | [Support Vector Machines (SVM)](SVM/README.md) | Identify the points that determine the margin and explore how kernels change the decision boundary. | [Interview traps](SVM/INTERVIEW_TRAPS.md) |
 | 11 | [Naive Bayes](Naive-Bayes/README.md) | Update a class probability using evidence and explain how correlated clues can make a spam filter overconfident. | [Interview traps](Naive-Bayes/INTERVIEW_TRAPS.md) |
 | 12 | [Gradient Boosting](Gradient-Boosting/README.md) | Revisit trees and loss functions. Work through two rounds by hand to see how each tree corrects the ensemble. | [Interview traps](Gradient-Boosting/INTERVIEW_TRAPS.md) |
-| 13 | [XGBoost](XGBoost/README.md) | Use gradients and curvature to calculate leaf weights and split gain. Then train, explain and serve a model. | [Interview traps](XGBoost/INTERVIEW_TRAPS.md) |
+| 13 | [AdaBoost](AdaBoost/README.md) | Trace sample weights, build weighted stumps and compare six ensembles. | [Interview traps](AdaBoost/INTERVIEW_TRAPS.md) |
+| 14 | [XGBoost](XGBoost/README.md) | Use gradients and curvature to calculate leaf weights and split gain. Then train, explain and serve a model. | [Interview traps](XGBoost/INTERVIEW_TRAPS.md) |
 
 ## How to study each model
 

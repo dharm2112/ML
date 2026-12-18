@@ -1,6 +1,6 @@
 # 23 · Four applied projects
 
-Run the [project script](../../examples/projects.py) after training the churn service. See [all measured results](../../outputs/projects.json). The first three datasets are copied from [Gradient Boosting](../../../Gradient-Boosting/20_Projects/lesson.md) with the original training and test partitions. Housing prices are educational. Fraud and churn are synthetic. The ranking example generates synthetic queries.
+Run the [project script](../../examples/projects.py) after training the churn service. See [all measured results](../../outputs/projects.json). The first three datasets are copied from [Gradient Boosting](../../../Gradient-Boosting/theory/20_Projects/README.md) with the original training and test partitions. Housing prices are educational. Fraud and churn are synthetic. The ranking example generates synthetic queries.
 
 ## 1. House prices
 

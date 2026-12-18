@@ -9,7 +9,7 @@ Machine Learning Algorithms: From Scratch, Scikit-learn & Production Implementat
 
 This repository is a hands-on machine learning workspace and engineering portfolio. Completed modules combine **mathematical theory**, **NumPy implementations**, **scikit-learn workflows**, **visualizations**, and **modular pipelines** verified with automated `pytest` tests.
 
-**[Start with the Supervised Learning guide](Supervised-Learning/README.md)** to explore all 13 models in the recommended order, with links to each model’s README and interview questions.
+**[Start with the Supervised Learning guide](Supervised-Learning/README.md)** to explore all 14 models in the recommended order, with links to each model’s README and interview questions.
 
 ---
 
@@ -66,6 +66,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 | **Decision Tree** | Classification & regression, impurity/gain, pruning, mixed-data pipelines and monitoring | [Supervised-Learning/Decision-Tree](Supervised-Learning/Decision-Tree/README.md) | Complete |
 | **Random Forest** | Bootstrap, node-level feature sampling, OOB, importance, ten projects and versioned pipelines | [Supervised-Learning/Random-Forest](Supervised-Learning/Random-Forest/README.md) | Complete |
 | **Gradient Boosting** | Functional gradients, classic and histogram trees, three projects and a [boosting reference guide](Supervised-Learning/Gradient-Boosting/README.md#boosting-algorithms-and-references) | [Supervised-Learning/Gradient-Boosting](Supervised-Learning/Gradient-Boosting/README.md) | Complete |
+| **AdaBoost** | Weighted stumps, SAMME, AdaBoost.R2, four projects and batch inference | [Supervised-Learning/AdaBoost](Supervised-Learning/AdaBoost/README.md) | Complete |
 | **XGBoost** | Newton trees from scratch, native and sklearn APIs, four projects and FastAPI inference | [Supervised-Learning/XGBoost](Supervised-Learning/XGBoost/README.md) | Complete |
 | **Support Vector Machines (SVM)** | Margins, kernels, NumPy optimization, SVR and calibrated classification | [Supervised-Learning/SVM](Supervised-Learning/SVM/README.md) | Complete |
 | **K-Nearest Neighbors (KNN)** | Classification & regression, distances, scaling, tuning, NumPy and production pipelines | [Supervised-Learning/KNN](Supervised-Learning/KNN/README.md) | Complete |
@@ -105,6 +106,7 @@ ML/
 │   ├── Decision-Tree/                 # Complete module (splitting, pruning, mixed-data pipelines)
 │   ├── Random-Forest/                 # Complete module (bootstrap, OOB, inspection, production)
 │   ├── Gradient-Boosting/             # 22 lessons, three projects and a churn API
+│   ├── AdaBoost/                      # 24 lessons, four projects and batch inference
 │   ├── XGBoost/                       # 25 lessons, four projects and FastAPI
 │   ├── SVM/                           # Complete module (classification, SVR and novelty detection)
 │   ├── KNN/                           # Complete module (classification & regression)
@@ -116,7 +118,7 @@ ML/
 
 ## What Will You Find Inside Each Topic?
 
-Most completed modules follow the seven-part layout below. [XGBoost](Supervised-Learning/XGBoost/README.md) and [Naive Bayes](Supervised-Learning/Naive-Bayes/README.md) keep their numbered lessons inside `theory/`. [Gradient Boosting](Supervised-Learning/Gradient-Boosting/README.md) uses numbered folders at the module root.
+[Gradient Boosting](Supervised-Learning/Gradient-Boosting/README.md), [XGBoost](Supervised-Learning/XGBoost/README.md) and [Naive Bayes](Supervised-Learning/Naive-Bayes/README.md) follow the seven-part layout below and keep their numbered lessons inside `theory/`.
 
 | Subfolder | Contents |
 | :--- | :--- |
@@ -228,7 +230,8 @@ Follow the completed modules in order to build concepts progressively:
 10. **[Support Vector Machines](Supervised-Learning/SVM/README.md)** — Derive the margin, train a linear classifier and explore kernels and regression.
 11. **[Naive Bayes](Supervised-Learning/Naive-Bayes/README.md)** — Derive posterior probabilities, compare five likelihood models and build a spam filter.
 12. **[Gradient Boosting](Supervised-Learning/Gradient-Boosting/README.md)** — Derive loss gradients, implement sequential tree fitting and deploy a local churn model.
-13. **[XGBoost](Supervised-Learning/XGBoost/README.md)** — Calculate regularized split gains, train and interpret models, then serve a versioned churn classifier.
+13. **[AdaBoost](Supervised-Learning/AdaBoost/README.md)** — Trace sample weights, implement stumps and compare six ensembles.
+14. **[XGBoost](Supervised-Learning/XGBoost/README.md)** — Calculate regularized split gains, train and interpret models, then serve a versioned churn classifier.
 
 ---
 
@@ -251,7 +254,7 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (13 Modules)
+### Completed (14 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
@@ -264,10 +267,11 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 - [x] Support Vector Machines (SVM)
 - [x] Naive Bayes
 - [x] Gradient Boosting
+- [x] AdaBoost
 - [x] XGBoost
 
 ### Upcoming / Planned
-- [ ] AdaBoost, LightGBM and CatBoost
+- [ ] LightGBM and CatBoost
 - [ ] Unsupervised Learning
 
 ---

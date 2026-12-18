@@ -1,6 +1,6 @@
 # Gradient boosting · Tricky interview questions
 
-[Module guide](README.md) · [Practice with the local example](14_From_Scratch/boost.py)
+[Module guide](README.md) · [Practice with the local example](from-scratch/boost.py)
 
 Try answering each question aloud before reading the explanation. Use the follow-up to check which assumptions matter.
 

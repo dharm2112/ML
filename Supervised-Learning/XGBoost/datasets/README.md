@@ -1,6 +1,6 @@
 # XGBoost datasets
 
-The projects use the original educational splits from [Gradient Boosting](../../Gradient-Boosting/20_Projects/lesson.md). Use the training files for fitting and validation. Reserve the test files for final evaluation.
+The projects use the original educational splits from [Gradient Boosting](../../Gradient-Boosting/theory/20_Projects/README.md). Use the training files for fitting and validation. Reserve the test files for final evaluation.
 
 | Project | Training rows | Test rows | Target |
 |---|---|---|---|
