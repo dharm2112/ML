@@ -1,0 +1,56 @@
+{
+  "best": {
+    "ada__estimator__max_depth": 2,
+    "ada__estimator__min_samples_leaf": 8,
+    "ada__learning_rate": 0.3,
+    "ada__n_estimators": 60
+  },
+  "cv_auc": 0.8558017808849806,
+  "accuracy": 0.7866666666666666,
+  "roc_auc": 0.8571047008547009,
+  "pr_auc": 0.7639057441390145,
+  "average_precision": 0.7636443663790894,
+  "confusion": [
+    [
+      63,
+      15
+    ],
+    [
+      17,
+      55
+    ]
+  ],
+  "classes": {
+    "0": {
+      "precision": 0.7875,
+      "recall": 0.8076923076923077,
+      "f1-score": 0.7974683544303798,
+      "support": 78.0
+    },
+    "1": {
+      "precision": 0.7857142857142857,
+      "recall": 0.7638888888888888,
+      "f1-score": 0.7746478873239436,
+      "support": 72.0
+    },
+    "accuracy": 0.7866666666666666,
+    "macro avg": {
+      "precision": 0.7866071428571428,
+      "recall": 0.7857905982905983,
+      "f1-score": 0.7860581208771618,
+      "support": 150.0
+    },
+    "weighted avg": {
+      "precision": 0.7866428571428571,
+      "recall": 0.7866666666666666,
+      "f1-score": 0.7865145302192904,
+      "support": 150.0
+    }
+  },
+  "importance": {
+    "income": 0.01423180377329395,
+    "debt": 0.06837729915029353,
+    "history_years": 0.07380284835505152,
+    "debt_share": 0.8435880487213611
+  }
+}
