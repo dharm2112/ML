@@ -1,0 +1,12 @@
+{
+  "random": {
+    "tree__num_leaves": 16,
+    "tree__learning_rate": 0.08
+  },
+  "random_auc": 0.7733364500545425,
+  "optuna": {
+    "tree__num_leaves": 4,
+    "tree__learning_rate": 0.08
+  },
+  "optuna_auc": 0.7847124824684432
+}
