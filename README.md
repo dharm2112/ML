@@ -9,7 +9,7 @@ Machine Learning Algorithms: From Scratch, Scikit-learn & Production Implementat
 
 This repository is a hands-on machine learning workspace and engineering portfolio. Completed modules combine **mathematical theory**, **NumPy implementations**, **scikit-learn workflows**, **visualizations**, and **modular pipelines** verified with automated `pytest` tests.
 
-**[Start with the Supervised Learning guide](Supervised-Learning/README.md)** to explore all 15 models in the recommended order, with links to each model’s README and interview questions.
+**[Start with the Supervised Learning guide](Supervised-Learning/README.md)** to explore all 16 models in the recommended order, with links to each model’s README and interview questions.
 
 ---
 
@@ -69,6 +69,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 | **AdaBoost** | Weighted stumps, SAMME, AdaBoost.R2, four projects and batch inference | [Supervised-Learning/AdaBoost](Supervised-Learning/AdaBoost/README.md) | Complete |
 | **XGBoost** | Newton trees from scratch, native and sklearn APIs, four projects and FastAPI inference | [Supervised-Learning/XGBoost](Supervised-Learning/XGBoost/README.md) | Complete |
 | **LightGBM** | Histogram trees, GOSS, EFB, four projects and FastAPI inference | [Supervised-Learning/LightGBM](Supervised-Learning/LightGBM/README.md) | Complete |
+| **CatBoost** | Ordered boosting, symmetric trees, three projects and FastAPI inference | [Supervised-Learning/CatBoost](Supervised-Learning/CatBoost/README.md) | Complete |
 | **Support Vector Machines (SVM)** | Margins, kernels, NumPy optimization, SVR and calibrated classification | [Supervised-Learning/SVM](Supervised-Learning/SVM/README.md) | Complete |
 | **K-Nearest Neighbors (KNN)** | Classification & regression, distances, scaling, tuning, NumPy and production pipelines | [Supervised-Learning/KNN](Supervised-Learning/KNN/README.md) | Complete |
 | **Naive Bayes** | Five variants, NumPy implementations, text and numeric projects, spam API | [Supervised-Learning/Naive-Bayes](Supervised-Learning/Naive-Bayes/README.md) | Complete |
@@ -110,6 +111,7 @@ ML/
 │   ├── AdaBoost/                      # 24 lessons, four projects and batch inference
 │   ├── XGBoost/                       # 25 lessons, four projects and FastAPI
 │   ├── LightGBM/                      # 28 lessons, four projects and FastAPI
+│   ├── CatBoost/                      # 12 lessons, three projects and FastAPI
 │   ├── SVM/                           # Complete module (classification, SVR and novelty detection)
 │   ├── KNN/                           # Complete module (classification & regression)
 │   └── Naive-Bayes/                   # Five classifiers and three projects
@@ -235,6 +237,7 @@ Follow the completed modules in order to build concepts progressively:
 13. **[AdaBoost](Supervised-Learning/AdaBoost/README.md)** — Trace sample weights, implement stumps and compare six ensembles.
 14. **[XGBoost](Supervised-Learning/XGBoost/README.md)** — Calculate regularized split gains, train and interpret models, then serve a versioned churn classifier.
 15. **[LightGBM](Supervised-Learning/LightGBM/README.md)** — Build histogram trees, rank search results and serve churn predictions.
+16. **[CatBoost](Supervised-Learning/CatBoost/README.md)** — Derive ordered category statistics, fit symmetric trees and interpret churn predictions.
 
 ---
 
@@ -257,7 +260,7 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (15 Modules)
+### Completed (16 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
@@ -273,9 +276,10 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 - [x] AdaBoost
 - [x] XGBoost
 - [x] LightGBM
+- [x] CatBoost
 
 ### Upcoming / Planned
-- [ ] CatBoost
+- [ ] Extra Trees
 - [ ] Unsupervised Learning
 
 ---

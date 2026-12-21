@@ -1,0 +1,26 @@
+{
+  "GridSearchCV": {
+    "auc": 0.8014648589683654,
+    "params": {
+      "depth": 5,
+      "l2_leaf_reg": 1,
+      "learning_rate": 0.1
+    }
+  },
+  "RandomizedSearchCV": {
+    "auc": 0.8014648589683654,
+    "params": {
+      "learning_rate": 0.1,
+      "l2_leaf_reg": 1,
+      "depth": 5
+    }
+  },
+  "Optuna": {
+    "auc": 0.7960105968521116,
+    "params": {
+      "depth": 5,
+      "learning_rate": 0.04,
+      "l2_leaf_reg": 1
+    }
+  }
+}

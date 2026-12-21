@@ -21,6 +21,7 @@ Start with **Linear Regression** and follow the table from top to bottom. Each m
 | 13 | [AdaBoost](AdaBoost/README.md) | Trace sample weights, build weighted stumps and compare six ensembles. | [Interview traps](AdaBoost/INTERVIEW_TRAPS.md) |
 | 14 | [XGBoost](XGBoost/README.md) | Use gradients and curvature to calculate leaf weights and split gain. Then train, explain and serve a model. | [Interview traps](XGBoost/INTERVIEW_TRAPS.md) |
 | 15 | [LightGBM](LightGBM/README.md) | Build a histogram tree, trace leaf-wise growth and evaluate four projects including search ranking. | [Interview traps](LightGBM/INTERVIEW_TRAPS.md) |
+| 16 | [CatBoost](CatBoost/README.md) | Trace ordered target statistics, build symmetric trees and explain churn scores with SHAP. | [Interview traps](CatBoost/INTERVIEW_TRAPS.md) |
 
 ## How to study each model
 
