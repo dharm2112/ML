@@ -1,0 +1,338 @@
+{
+  "comparison": {
+    "numpy": 165.39753692894777,
+    "sklearn": 165.39753692894783,
+    "iterations": 3,
+    "centers": [
+      [
+        -0.030574579622798304,
+        -0.049856798751374276
+      ],
+      [
+        5.006980655060661,
+        0.9760084044258304
+      ],
+      [
+        1.9783406199555769,
+        4.92192295972433
+      ]
+    ],
+    "first_distances": [
+      0.828851649077649,
+      5.094800217330956,
+      6.009676000387261
+    ],
+    "ari": 1.0
+  },
+  "trials": [
+    {
+      "init": "random",
+      "n_init": 1,
+      "limit": 1,
+      "tol": 0.0,
+      "method": "lloyd",
+      "cost": 108.9950494098688,
+      "steps": 1
+    },
+    {
+      "init": "random",
+      "n_init": 1,
+      "limit": 1,
+      "tol": 0.0,
+      "method": "elkan",
+      "cost": 108.79550670228348,
+      "steps": 1
+    },
+    {
+      "init": "random",
+      "n_init": 1,
+      "limit": 100,
+      "tol": 0.0001,
+      "method": "lloyd",
+      "cost": 98.80769272556533,
+      "steps": 5
+    },
+    {
+      "init": "random",
+      "n_init": 1,
+      "limit": 100,
+      "tol": 0.0001,
+      "method": "elkan",
+      "cost": 98.80769272556533,
+      "steps": 5
+    },
+    {
+      "init": "random",
+      "n_init": 1,
+      "limit": 100,
+      "tol": 0.1,
+      "method": "lloyd",
+      "cost": 98.90300285144946,
+      "steps": 3
+    },
+    {
+      "init": "random",
+      "n_init": 1,
+      "limit": 100,
+      "tol": 0.1,
+      "method": "elkan",
+      "cost": 98.90300285144946,
+      "steps": 3
+    },
+    {
+      "init": "random",
+      "n_init": 10,
+      "limit": 1,
+      "tol": 0.0,
+      "method": "lloyd",
+      "cost": 70.87510809657695,
+      "steps": 1
+    },
+    {
+      "init": "random",
+      "n_init": 10,
+      "limit": 1,
+      "tol": 0.0,
+      "method": "elkan",
+      "cost": 70.87510809657695,
+      "steps": 1
+    },
+    {
+      "init": "random",
+      "n_init": 10,
+      "limit": 100,
+      "tol": 0.0001,
+      "method": "lloyd",
+      "cost": 65.56840815571681,
+      "steps": 10
+    },
+    {
+      "init": "random",
+      "n_init": 10,
+      "limit": 100,
+      "tol": 0.0001,
+      "method": "elkan",
+      "cost": 65.56840815571681,
+      "steps": 10
+    },
+    {
+      "init": "random",
+      "n_init": 10,
+      "limit": 100,
+      "tol": 0.1,
+      "method": "lloyd",
+      "cost": 65.56840815571681,
+      "steps": 5
+    },
+    {
+      "init": "random",
+      "n_init": 10,
+      "limit": 100,
+      "tol": 0.1,
+      "method": "elkan",
+      "cost": 65.56840815571681,
+      "steps": 5
+    },
+    {
+      "init": "k-means++",
+      "n_init": 1,
+      "limit": 1,
+      "tol": 0.0,
+      "method": "lloyd",
+      "cost": 65.90218522172323,
+      "steps": 1
+    },
+    {
+      "init": "k-means++",
+      "n_init": 1,
+      "limit": 1,
+      "tol": 0.0,
+      "method": "elkan",
+      "cost": 65.90218522172323,
+      "steps": 1
+    },
+    {
+      "init": "k-means++",
+      "n_init": 1,
+      "limit": 100,
+      "tol": 0.0001,
+      "method": "lloyd",
+      "cost": 65.56840815571681,
+      "steps": 4
+    },
+    {
+      "init": "k-means++",
+      "n_init": 1,
+      "limit": 100,
+      "tol": 0.0001,
+      "method": "elkan",
+      "cost": 65.56840815571681,
+      "steps": 4
+    },
+    {
+      "init": "k-means++",
+      "n_init": 1,
+      "limit": 100,
+      "tol": 0.1,
+      "method": "lloyd",
+      "cost": 65.60384752570874,
+      "steps": 2
+    },
+    {
+      "init": "k-means++",
+      "n_init": 1,
+      "limit": 100,
+      "tol": 0.1,
+      "method": "elkan",
+      "cost": 65.60384752570874,
+      "steps": 2
+    },
+    {
+      "init": "k-means++",
+      "n_init": 10,
+      "limit": 1,
+      "tol": 0.0,
+      "method": "lloyd",
+      "cost": 65.61910100284308,
+      "steps": 1
+    },
+    {
+      "init": "k-means++",
+      "n_init": 10,
+      "limit": 1,
+      "tol": 0.0,
+      "method": "elkan",
+      "cost": 65.61910100284308,
+      "steps": 1
+    },
+    {
+      "init": "k-means++",
+      "n_init": 10,
+      "limit": 100,
+      "tol": 0.0001,
+      "method": "lloyd",
+      "cost": 65.56840815571681,
+      "steps": 4
+    },
+    {
+      "init": "k-means++",
+      "n_init": 10,
+      "limit": 100,
+      "tol": 0.0001,
+      "method": "elkan",
+      "cost": 65.56840815571681,
+      "steps": 4
+    },
+    {
+      "init": "k-means++",
+      "n_init": 10,
+      "limit": 100,
+      "tol": 0.1,
+      "method": "lloyd",
+      "cost": 65.60384752570874,
+      "steps": 2
+    },
+    {
+      "init": "k-means++",
+      "n_init": 10,
+      "limit": 100,
+      "tol": 0.1,
+      "method": "elkan",
+      "cost": 65.60384752570874,
+      "steps": 2
+    }
+  ],
+  "iris": {
+    "StandardScaler": {
+      "silhouette": 0.45994823920518635,
+      "homogeneity": 0.659126501804901,
+      "completeness": 0.659847677962776,
+      "v_measure": 0.659486892724918,
+      "ari": 0.6201351808870379,
+      "nmi": 0.659486892724918
+    },
+    "StandardScaler_pca": {
+      "silhouette": 0.5091683341538228,
+      "homogeneity": 0.659126501804901,
+      "completeness": 0.659847677962776,
+      "v_measure": 0.659486892724918,
+      "ari": 0.6201351808870379,
+      "nmi": 0.659486892724918
+    },
+    "MinMaxScaler": {
+      "silhouette": 0.5047687565398589,
+      "homogeneity": 0.7364192881252849,
+      "completeness": 0.7474865805095324,
+      "v_measure": 0.7419116631817836,
+      "ari": 0.7163421126838476,
+      "nmi": 0.7419116631817836
+    },
+    "MinMaxScaler_pca": {
+      "silhouette": 0.5653841740615906,
+      "homogeneity": 0.7364192881252849,
+      "completeness": 0.7474865805095324,
+      "v_measure": 0.7419116631817836,
+      "ari": 0.7163421126838476,
+      "nmi": 0.7419116631817836
+    },
+    "RobustScaler": {
+      "silhouette": 0.44364013112952355,
+      "homogeneity": 0.6161091599386099,
+      "completeness": 0.6163321117875399,
+      "v_measure": 0.6162206156967887,
+      "ari": 0.580252001964217,
+      "nmi": 0.6162206156967887
+    },
+    "RobustScaler_pca": {
+      "silhouette": 0.4778333658126818,
+      "homogeneity": 0.6161091599386098,
+      "completeness": 0.6163321117875398,
+      "v_measure": 0.6162206156967885,
+      "ari": 0.580252001964217,
+      "nmi": 0.6162206156967885
+    }
+  },
+  "moons": {
+    "KMeans": {
+      "groups": 2,
+      "noise": 0,
+      "ari": 0.24748333370867506
+    },
+    "AgglomerativeClustering": {
+      "groups": 2,
+      "noise": 0,
+      "ari": 0.5169109871765281
+    },
+    "DBSCAN": {
+      "groups": 2,
+      "noise": 0,
+      "ari": 1.0
+    },
+    "OPTICS": {
+      "groups": 17,
+      "noise": 89,
+      "ari": 0.06529430208976755
+    },
+    "GaussianMixture": {
+      "groups": 2,
+      "noise": 0,
+      "ari": 0.4976978374347502
+    },
+    "MeanShift": {
+      "groups": 5,
+      "noise": 0,
+      "ari": 0.30185922313920405
+    },
+    "BisectingKMeans": {
+      "groups": 2,
+      "noise": 0,
+      "ari": 0.24748333370867506
+    },
+    "MiniBatchKMeans": {
+      "groups": 2,
+      "noise": 0,
+      "ari": 0.24748872081322598
+    }
+  },
+  "weighted_center": 2.5
+}

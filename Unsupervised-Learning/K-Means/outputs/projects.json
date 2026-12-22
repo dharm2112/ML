@@ -1,0 +1,31 @@
+{
+  "rfm": [
+    {
+      "segment": 0,
+      "recency": 11.76,
+      "frequency": 17.29,
+      "monetary": 1842.19,
+      "count": 76
+    },
+    {
+      "segment": 1,
+      "recency": 144.76,
+      "frequency": 2.89,
+      "monetary": 100.62,
+      "count": 91
+    },
+    {
+      "segment": 2,
+      "recency": 49.14,
+      "frequency": 8.23,
+      "monetary": 527.23,
+      "count": 73
+    }
+  ],
+  "image": {
+    "pixels": 68480,
+    "raw_rgb_bytes": 205440,
+    "indexed_png_bytes": 16010,
+    "mse": 115.05568535825545
+  }
+}

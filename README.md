@@ -11,6 +11,8 @@ This repository is a hands-on machine learning workspace and engineering portfol
 
 **[Start with the Supervised Learning guide](Supervised-Learning/README.md)** to explore all 16 models in the recommended order, with links to each model’s README and interview questions.
 
+**[Explore Unsupervised Learning](Unsupervised-Learning/README.md)** starting with [K-Means](Unsupervised-Learning/K-Means/README.md), eight notebooks and three clustering projects.
+
 ---
 
 ## Table of Contents
@@ -78,7 +80,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 
 | Category | Path | Status |
 | :--- | :--- | :--- |
-| **Unsupervised Learning** | [Unsupervised-Learning](Unsupervised-Learning) | Planned (placeholder directory) |
+| **K-Means Clustering** | [Model guide](Unsupervised-Learning/K-Means/README.md) · [Interview traps](Unsupervised-Learning/K-Means/INTERVIEW_TRAPS.md) · [Learning order](Unsupervised-Learning/README.md) | Complete |
 
 ### Cross-Cutting Engineering & ML Topics (Included in Completed Modules)
 
@@ -115,7 +117,8 @@ ML/
 │   ├── SVM/                           # Complete module (classification, SVR and novelty detection)
 │   ├── KNN/                           # Complete module (classification & regression)
 │   └── Naive-Bayes/                   # Five classifiers and three projects
-└── Unsupervised-Learning/             # Planned unsupervised ML modules
+└── Unsupervised-Learning/             # Clustering, dimensionality reduction and anomaly detection
+    └── K-Means/                       # 15 lessons, eight notebooks and three projects
 ```
 
 ---
@@ -238,6 +241,7 @@ Follow the completed modules in order to build concepts progressively:
 14. **[XGBoost](Supervised-Learning/XGBoost/README.md)** — Calculate regularized split gains, train and interpret models, then serve a versioned churn classifier.
 15. **[LightGBM](Supervised-Learning/LightGBM/README.md)** — Build histogram trees, rank search results and serve churn predictions.
 16. **[CatBoost](Supervised-Learning/CatBoost/README.md)** — Derive ordered category statistics, fit symmetric trees and interpret churn predictions.
+17. **[K-Means](Unsupervised-Learning/K-Means/README.md)** — Start unsupervised learning with centroid updates, cluster evaluation and segmentation.
 
 ---
 
@@ -260,7 +264,7 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (16 Modules)
+### Completed (17 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
@@ -277,10 +281,11 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 - [x] XGBoost
 - [x] LightGBM
 - [x] CatBoost
+- [x] K-Means Clustering
 
 ### Upcoming / Planned
 - [ ] Extra Trees
-- [ ] Unsupervised Learning
+- [ ] Hierarchical Clustering
 
 ---
 

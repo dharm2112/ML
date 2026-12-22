@@ -1,0 +1,37 @@
+{
+  "model_bytes": 3655,
+  "rss_before": 165240832,
+  "1": {
+    "median_ms": 2.6870000000371874,
+    "p95_ms": 3.6653149999551715
+  },
+  "200": {
+    "median_ms": 3.322650000086469,
+    "p95_ms": 4.938314999924387
+  },
+  "rss_after": 165994496,
+  "baseline": {
+    "shares": [
+      0.405,
+      0.195,
+      0.11,
+      0.175,
+      0.115
+    ],
+    "total_variation": 0.0,
+    "far_fraction": 0.05,
+    "alert": false
+  },
+  "shifted": {
+    "shares": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "total_variation": 0.805,
+    "far_fraction": 1.0,
+    "alert": true
+  }
+}
