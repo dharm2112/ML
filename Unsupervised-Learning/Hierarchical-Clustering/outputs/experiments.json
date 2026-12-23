@@ -1,0 +1,658 @@
+{
+  "reference": {
+    "single": {
+      "scipy_ari": 1.0,
+      "height_error": 0.0,
+      "sklearn_ari": 1.0
+    },
+    "complete": {
+      "scipy_ari": 1.0,
+      "height_error": 0.0,
+      "sklearn_ari": 1.0
+    },
+    "average": {
+      "scipy_ari": 1.0,
+      "height_error": 2.220446049250313e-16,
+      "sklearn_ari": 1.0
+    },
+    "centroid": {
+      "scipy_ari": 1.0,
+      "height_error": 2.220446049250313e-16
+    },
+    "ward": {
+      "scipy_ari": 1.0,
+      "height_error": 1.7763568394002505e-15,
+      "sklearn_ari": 1.0
+    }
+  },
+  "mall": [
+    {
+      "method": "single",
+      "metric": "euclidean",
+      "k": 2,
+      "cophenetic": 0.7218877792812002,
+      "silhouette": 0.43387620121792864,
+      "db_euclidean": 0.37205933896391025,
+      "ch_euclidean": 5.142590756850343
+    },
+    {
+      "method": "single",
+      "metric": "euclidean",
+      "k": 3,
+      "cophenetic": 0.7218877792812002,
+      "silhouette": 0.3613319297400044,
+      "db_euclidean": 0.36688107102463835,
+      "ch_euclidean": 5.2884461843208355
+    },
+    {
+      "method": "single",
+      "metric": "euclidean",
+      "k": 4,
+      "cophenetic": 0.7218877792812002,
+      "silhouette": 0.30405882142744345,
+      "db_euclidean": 0.4269176178585875,
+      "ch_euclidean": 6.118029606239543
+    },
+    {
+      "method": "single",
+      "metric": "euclidean",
+      "k": 5,
+      "cophenetic": 0.7218877792812002,
+      "silhouette": 0.2758004412314313,
+      "db_euclidean": 0.42306387610588303,
+      "ch_euclidean": 5.646954965133604
+    },
+    {
+      "method": "single",
+      "metric": "euclidean",
+      "k": 6,
+      "cophenetic": 0.7218877792812002,
+      "silhouette": 0.2797674027951988,
+      "db_euclidean": 0.5032987585952503,
+      "ch_euclidean": 23.10366648657351
+    },
+    {
+      "method": "single",
+      "metric": "euclidean",
+      "k": 7,
+      "cophenetic": 0.7218877792812002,
+      "silhouette": 0.2681328893586485,
+      "db_euclidean": 0.48683158924872366,
+      "ch_euclidean": 22.3427842599001
+    },
+    {
+      "method": "single",
+      "metric": "euclidean",
+      "k": 8,
+      "cophenetic": 0.7218877792812002,
+      "silhouette": 0.23572222459501954,
+      "db_euclidean": 0.48792012260669193,
+      "ch_euclidean": 19.392684842222305
+    },
+    {
+      "method": "single",
+      "metric": "euclidean",
+      "k": 9,
+      "cophenetic": 0.7218877792812002,
+      "silhouette": 0.22697673223620718,
+      "db_euclidean": 0.4677274512042113,
+      "ch_euclidean": 17.14915644384111
+    },
+    {
+      "method": "single",
+      "metric": "cityblock",
+      "k": 2,
+      "cophenetic": 0.7251840032732385,
+      "silhouette": 0.4131556780591019,
+      "db_euclidean": 0.3708841303810936,
+      "ch_euclidean": 5.173375115402267
+    },
+    {
+      "method": "single",
+      "metric": "cityblock",
+      "k": 3,
+      "cophenetic": 0.7251840032732385,
+      "silhouette": 0.32417962710661125,
+      "db_euclidean": 0.45500599392533275,
+      "ch_euclidean": 6.2690916259859355
+    },
+    {
+      "method": "single",
+      "metric": "cityblock",
+      "k": 4,
+      "cophenetic": 0.7251840032732385,
+      "silhouette": 0.25067179707086346,
+      "db_euclidean": 0.4269176178585875,
+      "ch_euclidean": 6.118029606239543
+    },
+    {
+      "method": "single",
+      "metric": "cityblock",
+      "k": 5,
+      "cophenetic": 0.7251840032732385,
+      "silhouette": 0.2217948576177728,
+      "db_euclidean": 0.42306387610588303,
+      "ch_euclidean": 5.646954965133604
+    },
+    {
+      "method": "single",
+      "metric": "cityblock",
+      "k": 6,
+      "cophenetic": 0.7251840032732385,
+      "silhouette": 0.19648542404035985,
+      "db_euclidean": 0.43198296555063714,
+      "ch_euclidean": 6.281242704456353
+    },
+    {
+      "method": "single",
+      "metric": "cityblock",
+      "k": 7,
+      "cophenetic": 0.7251840032732385,
+      "silhouette": 0.23636260947155804,
+      "db_euclidean": 0.48683158924872366,
+      "ch_euclidean": 22.3427842599001
+    },
+    {
+      "method": "single",
+      "metric": "cityblock",
+      "k": 8,
+      "cophenetic": 0.7251840032732385,
+      "silhouette": 0.20561050037293263,
+      "db_euclidean": 0.47359700214995865,
+      "ch_euclidean": 19.339599797990996
+    },
+    {
+      "method": "single",
+      "metric": "cityblock",
+      "k": 9,
+      "cophenetic": 0.7251840032732385,
+      "silhouette": 0.162596312578255,
+      "db_euclidean": 0.4642475599299883,
+      "ch_euclidean": 20.2363301465389
+    },
+    {
+      "method": "complete",
+      "metric": "euclidean",
+      "k": 2,
+      "cophenetic": 0.6669843292956471,
+      "silhouette": 0.36071083057634323,
+      "db_euclidean": 1.3480357645931664,
+      "ch_euclidean": 90.35525110251466
+    },
+    {
+      "method": "complete",
+      "metric": "euclidean",
+      "k": 3,
+      "cophenetic": 0.6669843292956471,
+      "silhouette": 0.46658474419000145,
+      "db_euclidean": 0.716482156943549,
+      "ch_euclidean": 151.33512126359477
+    },
+    {
+      "method": "complete",
+      "metric": "euclidean",
+      "k": 4,
+      "cophenetic": 0.6669843292956471,
+      "silhouette": 0.49588122834195303,
+      "db_euclidean": 0.6918983205179572,
+      "ch_euclidean": 173.43324344766637
+    },
+    {
+      "method": "complete",
+      "metric": "euclidean",
+      "k": 5,
+      "cophenetic": 0.6669843292956471,
+      "silhouette": 0.5531118656926701,
+      "db_euclidean": 0.5680153557656494,
+      "ch_euclidean": 247.2082256100627
+    },
+    {
+      "method": "complete",
+      "metric": "euclidean",
+      "k": 6,
+      "cophenetic": 0.6669843292956471,
+      "silhouette": 0.5440860136367434,
+      "db_euclidean": 0.546758563483467,
+      "ch_euclidean": 229.62065649600888
+    },
+    {
+      "method": "complete",
+      "metric": "euclidean",
+      "k": 7,
+      "cophenetic": 0.6669843292956471,
+      "silhouette": 0.5314268013240602,
+      "db_euclidean": 0.6070142884186706,
+      "ch_euclidean": 234.69700852528047
+    },
+    {
+      "method": "complete",
+      "metric": "euclidean",
+      "k": 8,
+      "cophenetic": 0.6669843292956471,
+      "silhouette": 0.5076878140523265,
+      "db_euclidean": 0.7642622826500399,
+      "ch_euclidean": 224.56018383038585
+    },
+    {
+      "method": "complete",
+      "metric": "euclidean",
+      "k": 9,
+      "cophenetic": 0.6669843292956471,
+      "silhouette": 0.4768636229150724,
+      "db_euclidean": 0.7741253760878047,
+      "ch_euclidean": 220.259422556619
+    },
+    {
+      "method": "complete",
+      "metric": "cityblock",
+      "k": 2,
+      "cophenetic": 0.6616049579330813,
+      "silhouette": 0.3928256770655097,
+      "db_euclidean": 1.3480357645931664,
+      "ch_euclidean": 90.35525110251466
+    },
+    {
+      "method": "complete",
+      "metric": "cityblock",
+      "k": 3,
+      "cophenetic": 0.6616049579330813,
+      "silhouette": 0.4606148897976341,
+      "db_euclidean": 0.716482156943549,
+      "ch_euclidean": 151.33512126359477
+    },
+    {
+      "method": "complete",
+      "metric": "cityblock",
+      "k": 4,
+      "cophenetic": 0.6616049579330813,
+      "silhouette": 0.48013676020969415,
+      "db_euclidean": 0.7212811880653531,
+      "ch_euclidean": 172.11569265866964
+    },
+    {
+      "method": "complete",
+      "metric": "cityblock",
+      "k": 5,
+      "cophenetic": 0.6616049579330813,
+      "silhouette": 0.566205764013718,
+      "db_euclidean": 0.5770940791763661,
+      "ch_euclidean": 242.84289482408101
+    },
+    {
+      "method": "complete",
+      "metric": "cityblock",
+      "k": 6,
+      "cophenetic": 0.6616049579330813,
+      "silhouette": 0.5430782898194535,
+      "db_euclidean": 0.6634594496935471,
+      "ch_euclidean": 235.0565474235414
+    },
+    {
+      "method": "complete",
+      "metric": "cityblock",
+      "k": 7,
+      "cophenetic": 0.6616049579330813,
+      "silhouette": 0.5207750097136958,
+      "db_euclidean": 0.7231225384462248,
+      "ch_euclidean": 239.9470903695866
+    },
+    {
+      "method": "complete",
+      "metric": "cityblock",
+      "k": 8,
+      "cophenetic": 0.6616049579330813,
+      "silhouette": 0.4468769984026939,
+      "db_euclidean": 0.7942846287526131,
+      "ch_euclidean": 223.34841919799672
+    },
+    {
+      "method": "complete",
+      "metric": "cityblock",
+      "k": 9,
+      "cophenetic": 0.6616049579330813,
+      "silhouette": 0.4348142257452377,
+      "db_euclidean": 0.7834014881096624,
+      "ch_euclidean": 205.28071246412003
+    },
+    {
+      "method": "average",
+      "metric": "euclidean",
+      "k": 2,
+      "cophenetic": 0.7217277784319628,
+      "silhouette": 0.3842337621772661,
+      "db_euclidean": 0.8543561756936698,
+      "ch_euclidean": 86.96155571243868
+    },
+    {
+      "method": "average",
+      "metric": "euclidean",
+      "k": 3,
+      "cophenetic": 0.7217277784319628,
+      "silhouette": 0.46658474419000145,
+      "db_euclidean": 0.716482156943549,
+      "ch_euclidean": 151.33512126359477
+    },
+    {
+      "method": "average",
+      "metric": "euclidean",
+      "k": 4,
+      "cophenetic": 0.7217277784319628,
+      "silhouette": 0.49588122834195303,
+      "db_euclidean": 0.6918983205179572,
+      "ch_euclidean": 173.43324344766637
+    },
+    {
+      "method": "average",
+      "metric": "euclidean",
+      "k": 5,
+      "cophenetic": 0.7217277784319628,
+      "silhouette": 0.4794263081846086,
+      "db_euclidean": 0.6432512549143867,
+      "ch_euclidean": 143.58917126492258
+    },
+    {
+      "method": "average",
+      "metric": "euclidean",
+      "k": 6,
+      "cophenetic": 0.7217277784319628,
+      "silhouette": 0.46540298817361486,
+      "db_euclidean": 0.6322343376993287,
+      "ch_euclidean": 129.05968593517832
+    },
+    {
+      "method": "average",
+      "metric": "euclidean",
+      "k": 7,
+      "cophenetic": 0.7217277784319628,
+      "silhouette": 0.5392582863552982,
+      "db_euclidean": 0.5547728196810183,
+      "ch_euclidean": 230.98515133239312
+    },
+    {
+      "method": "average",
+      "metric": "euclidean",
+      "k": 8,
+      "cophenetic": 0.7217277784319628,
+      "silhouette": 0.5179077514357665,
+      "db_euclidean": 0.6352061070160259,
+      "ch_euclidean": 213.47607227537628
+    },
+    {
+      "method": "average",
+      "metric": "euclidean",
+      "k": 9,
+      "cophenetic": 0.7217277784319628,
+      "silhouette": 0.5015271571743558,
+      "db_euclidean": 0.7220302832304268,
+      "ch_euclidean": 210.41289728665953
+    },
+    {
+      "method": "average",
+      "metric": "cityblock",
+      "k": 2,
+      "cophenetic": 0.7111909093226717,
+      "silhouette": 0.36661450477126095,
+      "db_euclidean": 0.8543561756936698,
+      "ch_euclidean": 86.96155571243868
+    },
+    {
+      "method": "average",
+      "metric": "cityblock",
+      "k": 3,
+      "cophenetic": 0.7111909093226717,
+      "silhouette": 0.4606148897976341,
+      "db_euclidean": 0.716482156943549,
+      "ch_euclidean": 151.33512126359477
+    },
+    {
+      "method": "average",
+      "metric": "cityblock",
+      "k": 4,
+      "cophenetic": 0.7111909093226717,
+      "silhouette": 0.49571977763241376,
+      "db_euclidean": 0.6871294121900667,
+      "ch_euclidean": 172.46414176110278
+    },
+    {
+      "method": "average",
+      "metric": "cityblock",
+      "k": 5,
+      "cophenetic": 0.7111909093226717,
+      "silhouette": 0.576947980372205,
+      "db_euclidean": 0.5704843476444964,
+      "ch_euclidean": 244.58103191330775
+    },
+    {
+      "method": "average",
+      "metric": "cityblock",
+      "k": 6,
+      "cophenetic": 0.7111909093226717,
+      "silhouette": 0.5565267836752631,
+      "db_euclidean": 0.5757056616273363,
+      "ch_euclidean": 230.8665283751453
+    },
+    {
+      "method": "average",
+      "metric": "cityblock",
+      "k": 7,
+      "cophenetic": 0.7111909093226717,
+      "silhouette": 0.5429566784555689,
+      "db_euclidean": 0.617370046231997,
+      "ch_euclidean": 236.28304519450404
+    },
+    {
+      "method": "average",
+      "metric": "cityblock",
+      "k": 8,
+      "cophenetic": 0.7111909093226717,
+      "silhouette": 0.5210288592685669,
+      "db_euclidean": 0.5538733773054122,
+      "ch_euclidean": 207.82532561942145
+    },
+    {
+      "method": "average",
+      "metric": "cityblock",
+      "k": 9,
+      "cophenetic": 0.7111909093226717,
+      "silhouette": 0.5055980271393365,
+      "db_euclidean": 0.6254695707560417,
+      "ch_euclidean": 196.7572291862372
+    },
+    {
+      "method": "centroid",
+      "metric": "euclidean",
+      "k": 2,
+      "cophenetic": 0.7173982395337909,
+      "silhouette": 0.3842337621772661,
+      "db_euclidean": 0.8543561756936698,
+      "ch_euclidean": 86.96155571243868
+    },
+    {
+      "method": "centroid",
+      "metric": "euclidean",
+      "k": 3,
+      "cophenetic": 0.7173982395337909,
+      "silhouette": 0.46658474419000145,
+      "db_euclidean": 0.716482156943549,
+      "ch_euclidean": 151.33512126359477
+    },
+    {
+      "method": "centroid",
+      "metric": "euclidean",
+      "k": 4,
+      "cophenetic": 0.7173982395337909,
+      "silhouette": 0.4403749615889977,
+      "db_euclidean": 0.6514347688336259,
+      "ch_euclidean": 109.31266829957156
+    },
+    {
+      "method": "centroid",
+      "metric": "euclidean",
+      "k": 5,
+      "cophenetic": 0.7173982395337909,
+      "silhouette": 0.4794263081846086,
+      "db_euclidean": 0.6432512549143867,
+      "ch_euclidean": 143.58917126492258
+    },
+    {
+      "method": "centroid",
+      "metric": "euclidean",
+      "k": 6,
+      "cophenetic": 0.7173982395337909,
+      "silhouette": 0.46540298817361486,
+      "db_euclidean": 0.6322343376993287,
+      "ch_euclidean": 129.05968593517832
+    },
+    {
+      "method": "centroid",
+      "metric": "euclidean",
+      "k": 7,
+      "cophenetic": 0.7173982395337909,
+      "silhouette": 0.5392582863552982,
+      "db_euclidean": 0.5547728196810183,
+      "ch_euclidean": 230.98515133239312
+    },
+    {
+      "method": "centroid",
+      "metric": "euclidean",
+      "k": 8,
+      "cophenetic": 0.7173982395337909,
+      "silhouette": 0.517584676816499,
+      "db_euclidean": 0.5812372821570633,
+      "ch_euclidean": 222.30696615770825
+    },
+    {
+      "method": "centroid",
+      "metric": "euclidean",
+      "k": 9,
+      "cophenetic": 0.7173982395337909,
+      "silhouette": 0.49685849232476087,
+      "db_euclidean": 0.6497930417352871,
+      "ch_euclidean": 211.46060253694574
+    },
+    {
+      "method": "ward",
+      "metric": "euclidean",
+      "k": 2,
+      "cophenetic": 0.72091281930771,
+      "silhouette": 0.3842337621772661,
+      "db_euclidean": 0.8543561756936698,
+      "ch_euclidean": 86.96155571243868
+    },
+    {
+      "method": "ward",
+      "metric": "euclidean",
+      "k": 3,
+      "cophenetic": 0.72091281930771,
+      "silhouette": 0.4610481446570447,
+      "db_euclidean": 0.7072871869794292,
+      "ch_euclidean": 143.77956237851728
+    },
+    {
+      "method": "ward",
+      "metric": "euclidean",
+      "k": 4,
+      "cophenetic": 0.72091281930771,
+      "silhouette": 0.4925507715349343,
+      "db_euclidean": 0.670717963503286,
+      "ch_euclidean": 169.6798307970432
+    },
+    {
+      "method": "ward",
+      "metric": "euclidean",
+      "k": 5,
+      "cophenetic": 0.72091281930771,
+      "silhouette": 0.5538089226688662,
+      "db_euclidean": 0.5778621190740154,
+      "ch_euclidean": 244.41032586596825
+    },
+    {
+      "method": "ward",
+      "metric": "euclidean",
+      "k": 6,
+      "cophenetic": 0.72091281930771,
+      "silhouette": 0.5386761871036926,
+      "db_euclidean": 0.6448680513555294,
+      "ch_euclidean": 233.308805882812
+    },
+    {
+      "method": "ward",
+      "metric": "euclidean",
+      "k": 7,
+      "cophenetic": 0.72091281930771,
+      "silhouette": 0.5197949293475768,
+      "db_euclidean": 0.7132828244810087,
+      "ch_euclidean": 237.25850584230486
+    },
+    {
+      "method": "ward",
+      "metric": "euclidean",
+      "k": 8,
+      "cophenetic": 0.72091281930771,
+      "silhouette": 0.4308617778221774,
+      "db_euclidean": 0.7777411059944139,
+      "ch_euclidean": 250.58829418554288
+    },
+    {
+      "method": "ward",
+      "metric": "euclidean",
+      "k": 9,
+      "cophenetic": 0.72091281930771,
+      "silhouette": 0.43768997758154127,
+      "db_euclidean": 0.7764870413225805,
+      "ch_euclidean": 252.92935867906488
+    }
+  ],
+  "iris": {
+    "free": {
+      "ari": 0.6153229932145449,
+      "nmi": 0.6754701853436886
+    },
+    "neighbors": {
+      "ari": 0.6153229932145449,
+      "nmi": 0.6754701853436886
+    }
+  },
+  "thresholds": [
+    {
+      "height": 1.0,
+      "groups": 4,
+      "labels": [
+        3,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "height": 2.5,
+      "groups": 3,
+      "labels": [
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "height": 4.0,
+      "groups": 2,
+      "labels": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "height": 8.0,
+      "groups": 1,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

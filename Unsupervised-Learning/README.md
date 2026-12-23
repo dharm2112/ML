@@ -7,7 +7,7 @@ Start with [K-Means](K-Means/README.md). Work through one centroid update by han
 | Step | Model guide | Learning goal | Interview practice |
 |---:|---|---|---|
 | 1 | [K-Means](K-Means/README.md) | Fit centroids, select K and monitor new assignments | [Interview traps](K-Means/INTERVIEW_TRAPS.md) · [50 questions](K-Means/theory/15_Interview_Questions/README.md) |
-| 2 | Hierarchical Clustering | Read dendrograms and compare linkage choices | Planned |
+| 2 | [Hierarchical Clustering](Hierarchical-Clustering/README.md) | Trace merges, compare five linkage rules and cut dendrograms | [Interview traps](Hierarchical-Clustering/INTERVIEW_TRAPS.md) · [40 questions](Hierarchical-Clustering/theory/15_Interview_Questions/README.md) |
 | 3 | DBSCAN | Find dense neighborhoods and noise | Planned |
 | 4 | OPTICS | Read reachability across scales | Planned |
 | 5 | Gaussian Mixture Models | Interpret soft assignments and covariance | Planned |
