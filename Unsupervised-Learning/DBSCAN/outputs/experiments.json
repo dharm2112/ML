@@ -1,0 +1,548 @@
+{
+  "moons": {
+    "DBSCAN": {
+      "groups": 2,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": 0.33122014803328215,
+      "db": 1.1525181875894812,
+      "ch": 198.36948957549913,
+      "ari": 1.0,
+      "nmi": 1.0,
+      "homogeneity": 1.0,
+      "completeness": 1.0
+    },
+    "KMeans": {
+      "groups": 2,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": 0.48829153443678724,
+      "db": 0.7790811730206215,
+      "ch": 443.07474420314986,
+      "ari": 0.24748333370867506,
+      "nmi": 0.188735588361979,
+      "homogeneity": 0.18873256291848617,
+      "completeness": 0.18873861390247107
+    },
+    "AgglomerativeClustering": {
+      "groups": 2,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": 0.4411561974910062,
+      "db": 0.8200049587445243,
+      "ch": 328.61423910327375,
+      "ari": 0.5169109871765281,
+      "nmi": 0.5301510681963307,
+      "homogeneity": 0.5149577839754268,
+      "completeness": 0.5462681310590971
+    },
+    "GaussianMixture": {
+      "groups": 2,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": 0.4659996450619436,
+      "db": 0.8240812402200732,
+      "ch": 381.37921655864307,
+      "ari": 0.4976978374347502,
+      "nmi": 0.39856461357092277,
+      "homogeneity": 0.39856461357092277,
+      "completeness": 0.39856461357092277
+    },
+    "OPTICS": {
+      "groups": 2,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": 0.33122014803328215,
+      "db": 1.1525181875894812,
+      "ch": 198.36948957549913,
+      "ari": 1.0,
+      "nmi": 1.0,
+      "homogeneity": 1.0,
+      "completeness": 1.0
+    },
+    "HDBSCAN": {
+      "groups": 2,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": 0.33122014803328215,
+      "db": 1.1525181875894812,
+      "ch": 198.36948957549913,
+      "ari": 1.0,
+      "nmi": 1.0,
+      "homogeneity": 1.0,
+      "completeness": 1.0
+    }
+  },
+  "mall": [
+    {
+      "eps": 0.1,
+      "min_samples": 3,
+      "groups": 14,
+      "noise": 121,
+      "coverage": 0.395,
+      "silhouette": 0.5613321451543553,
+      "db": 0.4371559935733647,
+      "ch": 417.57997964496127
+    },
+    {
+      "eps": 0.18,
+      "min_samples": 3,
+      "groups": 10,
+      "noise": 69,
+      "coverage": 0.655,
+      "silhouette": 0.47110979480029147,
+      "db": 0.43912068706484764,
+      "ch": 135.15597218121394
+    },
+    {
+      "eps": 0.25,
+      "min_samples": 3,
+      "groups": 12,
+      "noise": 16,
+      "coverage": 0.92,
+      "silhouette": 0.40903811765706183,
+      "db": 0.7382820917729774,
+      "ch": 146.6237117947093
+    },
+    {
+      "eps": 0.3,
+      "min_samples": 3,
+      "groups": 9,
+      "noise": 14,
+      "coverage": 0.93,
+      "silhouette": 0.47204049387962216,
+      "db": 0.6745064942111203,
+      "ch": 176.36373641982087
+    },
+    {
+      "eps": 0.32,
+      "min_samples": 3,
+      "groups": 7,
+      "noise": 14,
+      "coverage": 0.93,
+      "silhouette": 0.5229405871771373,
+      "db": 0.55494528554524,
+      "ch": 213.25605126097832
+    },
+    {
+      "eps": 0.35,
+      "min_samples": 3,
+      "groups": 7,
+      "noise": 11,
+      "coverage": 0.945,
+      "silhouette": 0.5153893817159471,
+      "db": 0.5561741439740535,
+      "ch": 207.8087485433365
+    },
+    {
+      "eps": 0.38,
+      "min_samples": 3,
+      "groups": 4,
+      "noise": 10,
+      "coverage": 0.95,
+      "silhouette": 0.3953808255515419,
+      "db": 0.6012049471284664,
+      "ch": 97.17228378132755
+    },
+    {
+      "eps": 0.45,
+      "min_samples": 3,
+      "groups": 2,
+      "noise": 9,
+      "coverage": 0.955,
+      "silhouette": 0.38643740077405464,
+      "db": 0.7803604768416169,
+      "ch": 83.36549974464268
+    },
+    {
+      "eps": 0.6,
+      "min_samples": 3,
+      "groups": 1,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 3,
+      "groups": 1,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 0.1,
+      "min_samples": 5,
+      "groups": 4,
+      "noise": 166,
+      "coverage": 0.17,
+      "silhouette": 0.5632777273524515,
+      "db": 0.5409278030243008,
+      "ch": 97.19749742867326
+    },
+    {
+      "eps": 0.18,
+      "min_samples": 5,
+      "groups": 5,
+      "noise": 95,
+      "coverage": 0.525,
+      "silhouette": 0.6346192031379984,
+      "db": 0.3573490348925881,
+      "ch": 156.3853190429466
+    },
+    {
+      "eps": 0.25,
+      "min_samples": 5,
+      "groups": 6,
+      "noise": 50,
+      "coverage": 0.75,
+      "silhouette": 0.531656604742725,
+      "db": 0.5580197547757457,
+      "ch": 181.16585572849266
+    },
+    {
+      "eps": 0.3,
+      "min_samples": 5,
+      "groups": 7,
+      "noise": 35,
+      "coverage": 0.825,
+      "silhouette": 0.5243276105881419,
+      "db": 0.5799545599064792,
+      "ch": 185.57581111563167
+    },
+    {
+      "eps": 0.32,
+      "min_samples": 5,
+      "groups": 7,
+      "noise": 25,
+      "coverage": 0.875,
+      "silhouette": 0.5238851386257674,
+      "db": 0.6312345843331153,
+      "ch": 206.31278996411407
+    },
+    {
+      "eps": 0.35,
+      "min_samples": 5,
+      "groups": 6,
+      "noise": 23,
+      "coverage": 0.885,
+      "silhouette": 0.5577457478878458,
+      "db": 0.5106214011496587,
+      "ch": 245.3556771004503
+    },
+    {
+      "eps": 0.38,
+      "min_samples": 5,
+      "groups": 4,
+      "noise": 17,
+      "coverage": 0.915,
+      "silhouette": 0.488417032349414,
+      "db": 0.5810923525318081,
+      "ch": 153.5600928963507
+    },
+    {
+      "eps": 0.45,
+      "min_samples": 5,
+      "groups": 3,
+      "noise": 11,
+      "coverage": 0.945,
+      "silhouette": 0.35364142756852107,
+      "db": 0.7360557254613251,
+      "ch": 69.06275218800963
+    },
+    {
+      "eps": 0.6,
+      "min_samples": 5,
+      "groups": 1,
+      "noise": 5,
+      "coverage": 0.975,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 5,
+      "groups": 1,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 0.1,
+      "min_samples": 8,
+      "groups": 0,
+      "noise": 200,
+      "coverage": 0.0,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 0.18,
+      "min_samples": 8,
+      "groups": 1,
+      "noise": 135,
+      "coverage": 0.325,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 0.25,
+      "min_samples": 8,
+      "groups": 5,
+      "noise": 79,
+      "coverage": 0.605,
+      "silhouette": 0.5947188584860695,
+      "db": 0.42552902825310335,
+      "ch": 193.50900770525863
+    },
+    {
+      "eps": 0.3,
+      "min_samples": 8,
+      "groups": 5,
+      "noise": 72,
+      "coverage": 0.64,
+      "silhouette": 0.5925555190017017,
+      "db": 0.4749880418920102,
+      "ch": 212.2859621361763
+    },
+    {
+      "eps": 0.32,
+      "min_samples": 8,
+      "groups": 5,
+      "noise": 62,
+      "coverage": 0.69,
+      "silhouette": 0.5716611444671718,
+      "db": 0.6341823382264612,
+      "ch": 220.6831051411559
+    },
+    {
+      "eps": 0.35,
+      "min_samples": 8,
+      "groups": 4,
+      "noise": 55,
+      "coverage": 0.725,
+      "silhouette": 0.5994016095414765,
+      "db": 0.47129329077216214,
+      "ch": 252.7888770461789
+    },
+    {
+      "eps": 0.38,
+      "min_samples": 8,
+      "groups": 5,
+      "noise": 41,
+      "coverage": 0.795,
+      "silhouette": 0.5887654520633488,
+      "db": 0.4552655952880734,
+      "ch": 232.0650283423741
+    },
+    {
+      "eps": 0.45,
+      "min_samples": 8,
+      "groups": 3,
+      "noise": 19,
+      "coverage": 0.905,
+      "silhouette": 0.38197979257700443,
+      "db": 0.7103526235838485,
+      "ch": 73.29819750216829
+    },
+    {
+      "eps": 0.6,
+      "min_samples": 8,
+      "groups": 1,
+      "noise": 6,
+      "coverage": 0.97,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 8,
+      "groups": 1,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 0.1,
+      "min_samples": 12,
+      "groups": 0,
+      "noise": 200,
+      "coverage": 0.0,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 0.18,
+      "min_samples": 12,
+      "groups": 1,
+      "noise": 170,
+      "coverage": 0.15,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 0.25,
+      "min_samples": 12,
+      "groups": 1,
+      "noise": 124,
+      "coverage": 0.38,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 0.3,
+      "min_samples": 12,
+      "groups": 1,
+      "noise": 122,
+      "coverage": 0.39,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 0.32,
+      "min_samples": 12,
+      "groups": 2,
+      "noise": 107,
+      "coverage": 0.465,
+      "silhouette": 0.6060231496885824,
+      "db": 0.4504978584174564,
+      "ch": 100.85233626982345
+    },
+    {
+      "eps": 0.35,
+      "min_samples": 12,
+      "groups": 2,
+      "noise": 103,
+      "coverage": 0.485,
+      "silhouette": 0.5991948709880532,
+      "db": 0.4650630896693075,
+      "ch": 104.07040247881667
+    },
+    {
+      "eps": 0.38,
+      "min_samples": 12,
+      "groups": 3,
+      "noise": 91,
+      "coverage": 0.545,
+      "silhouette": 0.5609573018912033,
+      "db": 0.6238164593422892,
+      "ch": 143.26260214598264
+    },
+    {
+      "eps": 0.45,
+      "min_samples": 12,
+      "groups": 4,
+      "noise": 42,
+      "coverage": 0.79,
+      "silhouette": 0.5603233908304507,
+      "db": 0.5060728469823523,
+      "ch": 227.57522521731292
+    },
+    {
+      "eps": 0.6,
+      "min_samples": 12,
+      "groups": 1,
+      "noise": 11,
+      "coverage": 0.945,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 12,
+      "groups": 1,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    }
+  ],
+  "preprocessing": {
+    "StandardScaler": {
+      "groups": 6,
+      "noise": 23,
+      "coverage": 0.885,
+      "silhouette": 0.5577457478878458,
+      "db": 0.5106214011496587,
+      "ch": 245.3556771004503
+    },
+    "MinMaxScaler": {
+      "groups": 1,
+      "noise": 0,
+      "coverage": 1.0,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    "RobustScaler": {
+      "groups": 1,
+      "noise": 9,
+      "coverage": 0.955,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    "wide": {
+      "groups": 0,
+      "noise": 200,
+      "coverage": 0.0,
+      "silhouette": null,
+      "db": null,
+      "ch": null
+    },
+    "pca": {
+      "groups": 5,
+      "noise": 23,
+      "coverage": 0.885,
+      "silhouette": 0.5345937580569916,
+      "db": 0.5195070437341383,
+      "ch": 209.48759394840934
+    }
+  },
+  "border": {
+    "left_first": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "right_first": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "joins_left": [
+      true,
+      false
+    ]
+  }
+}

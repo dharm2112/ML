@@ -8,14 +8,15 @@ Start with [K-Means](K-Means/README.md). Work through one centroid update by han
 |---:|---|---|---|
 | 1 | [K-Means](K-Means/README.md) | Fit centroids, select K and monitor new assignments | [Interview traps](K-Means/INTERVIEW_TRAPS.md) · [50 questions](K-Means/theory/15_Interview_Questions/README.md) |
 | 2 | [Hierarchical Clustering](Hierarchical-Clustering/README.md) | Trace merges, compare five linkage rules and cut dendrograms | [Interview traps](Hierarchical-Clustering/INTERVIEW_TRAPS.md) · [40 questions](Hierarchical-Clustering/theory/15_Interview_Questions/README.md) |
-| 3 | DBSCAN | Find dense neighborhoods and noise | Planned |
+| 3 | [DBSCAN](DBSCAN/README.md) | Trace density reachability, tune the radius and interpret noise | [Interview traps](DBSCAN/INTERVIEW_TRAPS.md) · [50 questions](DBSCAN/theory/14_Interview_Questions/README.md) |
 | 4 | OPTICS | Read reachability across scales | Planned |
-| 5 | Gaussian Mixture Models | Interpret soft assignments and covariance | Planned |
-| 6 | Mean Shift | Find density modes | Planned |
-| 7 | Spectral Clustering | Partition a similarity graph | Planned |
-| 8 | PCA | Project data onto directions of high variance | Planned |
-| 9 | t-SNE | Visualize local neighborhoods | Planned |
-| 10 | UMAP | Explore manifold representations | Planned |
-| 11 | Isolation Forest | Detect unusual observations | Planned |
+| 5 | HDBSCAN | Explore stable groups across density levels | Planned |
+| 6 | Gaussian Mixture Models | Interpret soft assignments and covariance | Planned |
+| 7 | Mean Shift | Find density modes | Planned |
+| 8 | Spectral Clustering | Partition a similarity graph | Planned |
+| 9 | PCA | Project data onto directions of high variance | Planned |
+| 10 | t-SNE | Visualize local neighborhoods | Planned |
+| 11 | UMAP | Explore manifold representations | Planned |
+| 12 | Isolation Forest | Detect unusual observations | Planned |
 
 [Back to the repository](../README.md) · [Supervised learning](../Supervised-Learning/README.md)

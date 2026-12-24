@@ -11,7 +11,7 @@ This repository is a hands-on machine learning workspace and engineering portfol
 
 **[Start with the Supervised Learning guide](Supervised-Learning/README.md)** to explore all 16 models in the recommended order, with links to each model’s README and interview questions.
 
-**[Explore Unsupervised Learning](Unsupervised-Learning/README.md)** starting with [K-Means](Unsupervised-Learning/K-Means/README.md), then compare five linkage methods in [Hierarchical Clustering](Unsupervised-Learning/Hierarchical-Clustering/README.md).
+**[Explore Unsupervised Learning](Unsupervised-Learning/README.md)** starting with [K-Means](Unsupervised-Learning/K-Means/README.md), then study [Hierarchical Clustering](Unsupervised-Learning/Hierarchical-Clustering/README.md) and [DBSCAN](Unsupervised-Learning/DBSCAN/README.md).
 
 ---
 
@@ -82,6 +82,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 | :--- | :--- | :--- |
 | **K-Means Clustering** | [Model guide](Unsupervised-Learning/K-Means/README.md) · [Interview traps](Unsupervised-Learning/K-Means/INTERVIEW_TRAPS.md) · [Learning order](Unsupervised-Learning/README.md) | Complete |
 | **Hierarchical Clustering** | [Model guide](Unsupervised-Learning/Hierarchical-Clustering/README.md) · [Interview traps](Unsupervised-Learning/Hierarchical-Clustering/INTERVIEW_TRAPS.md) · [Learning order](Unsupervised-Learning/README.md) | Complete |
+| **DBSCAN** | [Model guide](Unsupervised-Learning/DBSCAN/README.md) · [Interview traps](Unsupervised-Learning/DBSCAN/INTERVIEW_TRAPS.md) · [Learning order](Unsupervised-Learning/README.md) | Complete |
 
 ### Cross-Cutting Engineering & ML Topics (Included in Completed Modules)
 
@@ -120,7 +121,8 @@ ML/
 │   └── Naive-Bayes/                   # Five classifiers and three projects
 └── Unsupervised-Learning/             # Clustering, dimensionality reduction and anomaly detection
     ├── K-Means/                       # 15 lessons, eight notebooks and three projects
-    └── Hierarchical-Clustering/       # 15 lessons, eight notebooks and three projects
+    ├── Hierarchical-Clustering/       # 15 lessons, eight notebooks and three projects
+    └── DBSCAN/                       # 14 lessons, eight notebooks and three projects
 ```
 
 ---
@@ -245,6 +247,7 @@ Follow the completed modules in order to build concepts progressively:
 16. **[CatBoost](Supervised-Learning/CatBoost/README.md)** — Derive ordered category statistics, fit symmetric trees and interpret churn predictions.
 17. **[K-Means](Unsupervised-Learning/K-Means/README.md)** — Start unsupervised learning with centroid updates, cluster evaluation and segmentation.
 18. **[Hierarchical Clustering](Unsupervised-Learning/Hierarchical-Clustering/README.md)** — Compare five linkage methods, read dendrograms and evaluate nested groups.
+19. **[DBSCAN](Unsupervised-Learning/DBSCAN/README.md)** — Follow density-connected groups, choose a neighborhood radius and investigate noise.
 
 ---
 
@@ -267,7 +270,7 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (18 Modules)
+### Completed (19 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
@@ -286,10 +289,11 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 - [x] CatBoost
 - [x] K-Means Clustering
 - [x] Hierarchical Clustering
+- [x] DBSCAN
 
 ### Upcoming / Planned
 - [ ] Extra Trees
-- [ ] DBSCAN
+- [ ] OPTICS
 
 ---
 
