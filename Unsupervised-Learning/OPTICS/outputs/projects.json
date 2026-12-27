@@ -1,0 +1,62 @@
+{
+  "gps": {
+    "OPTICS Xi": {
+      "groups": 3,
+      "noise": 0,
+      "sparse_assigned": 60
+    },
+    "DBSCAN 150 m": {
+      "groups": 2,
+      "noise": 62,
+      "sparse_assigned": 0
+    },
+    "DBSCAN 600 m": {
+      "groups": 2,
+      "noise": 18,
+      "sparse_assigned": 42
+    }
+  },
+  "transactions": {
+    "threshold": 0.965341403011967,
+    "top_rows": [
+      109,
+      110,
+      243,
+      81,
+      277
+    ],
+    "top_reach": [
+      1.365733485493959,
+      1.363405115725152,
+      1.357347304514466,
+      1.250090521252847,
+      1.191074444343154
+    ],
+    "roots": [
+      0
+    ],
+    "flagged": 16,
+    "noise": 224,
+    "overlap": 16,
+    "flag_matrix": [
+      [
+        273,
+        16
+      ],
+      [
+        11,
+        0
+      ]
+    ],
+    "noise_matrix": [
+      [
+        76,
+        213
+      ],
+      [
+        0,
+        11
+      ]
+    ]
+  }
+}
