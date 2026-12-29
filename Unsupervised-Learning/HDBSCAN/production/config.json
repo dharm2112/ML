@@ -1,0 +1,7 @@
+{
+  "min_cluster_size": 12,
+  "min_samples": 5,
+  "cluster_selection_method": "eom",
+  "prediction_data": true,
+  "core_dist_n_jobs": 1
+}

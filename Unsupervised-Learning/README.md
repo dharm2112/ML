@@ -10,7 +10,7 @@ Start with [K-Means](K-Means/README.md). Work through one centroid update by han
 | 2 | [Hierarchical Clustering](Hierarchical-Clustering/README.md) | Trace merges, compare five linkage rules and cut dendrograms | [Interview traps](Hierarchical-Clustering/INTERVIEW_TRAPS.md) · [40 questions](Hierarchical-Clustering/theory/15_Interview_Questions/README.md) |
 | 3 | [DBSCAN](DBSCAN/README.md) | Trace density reachability, tune the radius and interpret noise | [Interview traps](DBSCAN/INTERVIEW_TRAPS.md) · [50 questions](DBSCAN/theory/14_Interview_Questions/README.md) |
 | 4 | [OPTICS](OPTICS/README.md) | Trace core and reachability distances, read valleys and compare Xi with fixed cuts | [Interview traps](OPTICS/INTERVIEW_TRAPS.md) · [50 questions](OPTICS/theory/14_Interview_Questions/README.md) |
-| 5 | HDBSCAN | Explore stable groups across density levels | Planned |
+| 5 | [HDBSCAN](HDBSCAN/README.md) | Build the mutual reachability tree and select stable branches | [Interview traps](HDBSCAN/INTERVIEW_TRAPS.md) · [50 questions](HDBSCAN/theory/14_Interview_Questions/README.md) |
 | 6 | Gaussian Mixture Models | Interpret soft assignments and covariance | Planned |
 | 7 | Mean Shift | Find density modes | Planned |
 | 8 | Spectral Clustering | Partition a similarity graph | Planned |
