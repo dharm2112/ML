@@ -11,7 +11,7 @@ This repository is a hands-on machine learning workspace and engineering portfol
 
 **[Start with the Supervised Learning guide](Supervised-Learning/README.md)** to explore all 16 models in the recommended order, with links to each model’s README and interview questions.
 
-**[Explore Unsupervised Learning](Unsupervised-Learning/README.md)** starting with [K-Means](Unsupervised-Learning/K-Means/README.md), then study [Hierarchical Clustering](Unsupervised-Learning/Hierarchical-Clustering/README.md), [DBSCAN](Unsupervised-Learning/DBSCAN/README.md), [OPTICS](Unsupervised-Learning/OPTICS/README.md) and [HDBSCAN](Unsupervised-Learning/HDBSCAN/README.md).
+**[Explore Unsupervised Learning](Unsupervised-Learning/README.md)** starting with [K-Means](Unsupervised-Learning/K-Means/README.md), then study [Hierarchical Clustering](Unsupervised-Learning/Hierarchical-Clustering/README.md), [DBSCAN](Unsupervised-Learning/DBSCAN/README.md), [OPTICS](Unsupervised-Learning/OPTICS/README.md), [HDBSCAN](Unsupervised-Learning/HDBSCAN/README.md) and [Gaussian Mixture Models](Unsupervised-Learning/GMM/README.md).
 
 ---
 
@@ -85,6 +85,7 @@ Understanding Machine Learning requires more than calling `.fit()` and `.predict
 | **DBSCAN** | [Model guide](Unsupervised-Learning/DBSCAN/README.md) · [Interview traps](Unsupervised-Learning/DBSCAN/INTERVIEW_TRAPS.md) · [Learning order](Unsupervised-Learning/README.md) | Complete |
 | **OPTICS** | [Model guide](Unsupervised-Learning/OPTICS/README.md) · [Interview traps](Unsupervised-Learning/OPTICS/INTERVIEW_TRAPS.md) · [Learning order](Unsupervised-Learning/README.md) | Complete |
 | **HDBSCAN** | [Model guide](Unsupervised-Learning/HDBSCAN/README.md) · [Interview traps](Unsupervised-Learning/HDBSCAN/INTERVIEW_TRAPS.md) · [Learning order](Unsupervised-Learning/README.md) | Complete |
+| **Gaussian Mixture Models (GMM)** | [Model guide](Unsupervised-Learning/GMM/README.md) · [Interview traps](Unsupervised-Learning/GMM/INTERVIEW_TRAPS.md) · [Learning order](Unsupervised-Learning/README.md) | Complete |
 
 ### Cross-Cutting Engineering & ML Topics (Included in Completed Modules)
 
@@ -126,7 +127,8 @@ ML/
     ├── Hierarchical-Clustering/       # 15 lessons, eight notebooks and three projects
     ├── DBSCAN/                       # 14 lessons, eight notebooks and three projects
     ├── OPTICS/                       # 14 lessons, eight notebooks and three projects
-    └── HDBSCAN/                      # 14 lessons, eight notebooks and three projects
+    ├── HDBSCAN/                      # 14 lessons, eight notebooks and three projects
+    └── GMM/                          # 15 lessons, eight notebooks and three projects
 ```
 
 ---
@@ -254,6 +256,7 @@ Follow the completed modules in order to build concepts progressively:
 19. **[DBSCAN](Unsupervised-Learning/DBSCAN/README.md)** — Follow density-connected groups, choose a neighborhood radius and investigate noise.
 20. **[OPTICS](Unsupervised-Learning/OPTICS/README.md)** — Trace reachability, interpret density valleys and compare cluster extraction methods.
 21. **[HDBSCAN](Unsupervised-Learning/HDBSCAN/README.md)** — Build a density hierarchy, select stable branches and score new observations.
+22. **[Gaussian Mixture Models](Unsupervised-Learning/GMM/README.md)** — Trace EM, compare covariance structures and interpret posterior probabilities.
 
 ---
 
@@ -276,7 +279,7 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 
 ## Current Progress and Upcoming Topics
 
-### Completed (21 Modules)
+### Completed (22 Modules)
 - [x] Linear Regression
 - [x] Polynomial Regression
 - [x] Ridge Regression (L2 Regularization)
@@ -298,10 +301,11 @@ This repository grows progressively one algorithm at a time. As each new ML topi
 - [x] DBSCAN
 - [x] OPTICS
 - [x] HDBSCAN
+- [x] Gaussian Mixture Models (GMM)
 
 ### Upcoming / Planned
 - [ ] Extra Trees
-- [ ] Gaussian Mixture Models
+- [ ] Mean Shift
 
 ---
 

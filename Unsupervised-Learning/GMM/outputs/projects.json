@@ -1,0 +1,22 @@
+{
+  "customers": {
+    "ari_kmeans": 0.7958844802318132,
+    "below_90_percent": 9,
+    "ari_vs_standard": {
+      "StandardScaler": 1.0,
+      "MinMaxScaler": 0.9051270986902186,
+      "RobustScaler": 0.9051270986902186
+    }
+  },
+  "transactions": {
+    "cutoff": -5.893394028419238,
+    "alerts": 7,
+    "positives": 2,
+    "hits": 2,
+    "auc": 1.0
+  },
+  "digits": {
+    "rows": 1797,
+    "ari": 0.6195738944710418
+  }
+}

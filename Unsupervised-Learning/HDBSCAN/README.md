@@ -93,4 +93,4 @@ Practice the [50 questions](theory/14_Interview_Questions/README.md) and [five i
 - [Predicting new points](https://hdbscan.readthedocs.io/en/latest/prediction_tutorial.html)
 - [scikit-learn HDBSCAN and neighbor conventions](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.HDBSCAN.html)
 
-Next planned topic — Gaussian Mixture Models. Compare density membership strengths with posterior component probabilities.
+Next model — [Gaussian Mixture Models](../GMM/README.md). Compare density membership strengths with posterior component probabilities.

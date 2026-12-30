@@ -1,0 +1,56 @@
+{
+  "reference": {
+    "rows": 240,
+    "mean_log_density": -0.6925404897511052,
+    "weights": [
+      0.3474723226144974,
+      0.367607605040819,
+      0.2849200723446837
+    ],
+    "mean_memberships": [
+      0.3414566825999062,
+      0.38686209641400304,
+      0.2716812209860909
+    ],
+    "hard_counts": [
+      81,
+      93,
+      66
+    ],
+    "converged": true,
+    "iterations": 9,
+    "min_eigenvalue": 0.0018503800359283703,
+    "max_condition_number": 260.4181371934188,
+    "covariance_warning": false
+  },
+  "simulated": {
+    "rows": 240,
+    "mean_log_density": -4.215917590125913,
+    "weights": [
+      0.3474723226144974,
+      0.367607605040819,
+      0.2849200723446837
+    ],
+    "mean_memberships": [
+      0.3414566825999062,
+      0.3868903374890685,
+      0.2716529799110255
+    ],
+    "hard_counts": [
+      81,
+      93,
+      66
+    ],
+    "converged": true,
+    "iterations": 9,
+    "min_eigenvalue": 0.0018503800359283703,
+    "max_condition_number": 260.4181371934188,
+    "covariance_warning": false
+  },
+  "membership_delta": [
+    0.0,
+    2.824107506543827e-05,
+    -2.824107506538276e-05
+  ],
+  "log_density_delta": -3.5233771003748076
+}
